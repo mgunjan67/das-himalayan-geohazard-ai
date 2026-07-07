@@ -587,14 +587,16 @@ are publicly available through EnviDat record `10.16904/envidat.541`; the
 revision also includes a reproducible script for the targeted Brienz
 collapse-window input-pixelate audit. The local analysis package contains
 scripts to regenerate processed data, model outputs, alert metrics, figures,
-tables, and manuscript-supporting summaries. For peer review, the software and
-generated-results archive is supplied as Supplementary Software Archive S1,
-including the environment specification, raw-data download scripts, processing
-scripts, table and figure regeneration scripts, model-output summaries, and the
-Overleaf source package. Before final publication, the same release archive
-should be mirrored to a public repository and archived with a permanent DOI.
-The analysis was implemented in Python using the scientific Python and PyTorch
-ecosystems [18-22].
+tables, and manuscript-supporting summaries. The versioned code and
+manuscript-release repository is available at
+`https://github.com/mgunjan67/das-himalayan-geohazard-ai`. For peer review, the
+same software and generated-results materials are also supplied as
+Supplementary Software Archive S1, including the environment specification,
+raw-data download scripts, processing scripts, table and figure regeneration
+scripts, model-output summaries, and the Overleaf source package. Before final
+publication, the repository release should also be archived with a permanent
+DOI. The analysis was implemented in Python using the scientific Python and
+PyTorch ecosystems [18-22].
 
 ## References
 
