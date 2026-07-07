@@ -1,0 +1,4 @@
+feature_set,model,watch_threshold,warning_threshold,min_rain_6h_mm,n_alerts,false_alerts_before_rainfall,lead_hours_first_watch_to_head_scarp_onset,lead_hours_first_warning_to_rupture,time_under_warning_hours
+event_clock_only,logistic_regression_control,0.15,0.35,0.50,22,0,6.35,13.35,30.83
+rainfall_only,logistic_regression_control,0.55,0.75,1.00,14,0,2.35,9.35,16.25
+rainfall_plus_event_clock,logistic_regression_control,0.55,0.75,1.00,14,0,2.35,9.35,16.25

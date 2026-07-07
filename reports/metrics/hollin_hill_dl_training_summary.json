@@ -1,0 +1,51 @@
+{
+  "dataset": "data\\processed\\hollin_hill\\dl_windows_300s_5min.npz",
+  "models": [
+    "compact_cnn",
+    "hybrid_cnn_rain",
+    "residual_cnn",
+    "hybrid_residual_cnn_rain"
+  ],
+  "available_models": [
+    "compact_cnn",
+    "hybrid_cnn_rain",
+    "hybrid_residual_cnn_rain",
+    "residual_cnn"
+  ],
+  "best_validation_model": {
+    "feature_set": "das_tensor_rain",
+    "model": "hybrid_cnn_rain",
+    "split": "validation",
+    "model_path": "models\\checkpoints\\hollin_hill_dl\\hybrid_cnn_rain.pt",
+    "n_rows": 874,
+    "positive_fraction": 0.2414187643020595,
+    "best_epoch": 3,
+    "device": "cpu",
+    "accuracy": 0.9359267734553776,
+    "balanced_accuracy": 0.9577677224736048,
+    "precision": 0.7902621722846442,
+    "recall": 1.0,
+    "f1": 0.8828451882845189,
+    "brier": 0.04494746774435043,
+    "roc_auc": 0.9901925042711215,
+    "average_precision": 0.9683530323280473
+  },
+  "split": {
+    "train_sections": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "validation_sections": [
+      5
+    ],
+    "test_sections": [
+      6
+    ]
+  },
+  "epochs": 8,
+  "batch_size": 64,
+  "device": "cpu",
+  "caveat": "Real-data section-held-out DL benchmark. This is stronger than synthetic testing, but still not independent event/site validation."
+}

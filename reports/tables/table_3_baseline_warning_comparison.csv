@@ -1,0 +1,5 @@
+baseline,n_alerts,false_alerts_before_rainfall,lead_hours_first_watch_to_head_scarp_onset,lead_hours_first_warning_to_rupture,time_under_warning_hours
+rainfall_only,18,0,1.96,0.76,15.19
+das_only,28,6,32.02,14.61,13.88
+das_rain_gated,16,0,3.98,3.58,12.38
+das_rain_strict,12,0,NA,NA,8.44

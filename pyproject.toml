@@ -1,0 +1,60 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "das-himalayan-geohazard-ai"
+version = "0.1.0"
+description = "Research-grade DAS geohazard signal processing, ML, and early-warning prototype."
+readme = "README.md"
+requires-python = ">=3.11"
+license = {text = "MIT"}
+authors = [{name = "DAS Himalayan Geohazard AI Contributors"}]
+dependencies = [
+  "numpy",
+  "pandas",
+  "scipy",
+  "matplotlib",
+  "plotly",
+  "h5py",
+  "h5netcdf",
+  "zarr",
+  "xarray",
+  "obspy",
+  "scikit-learn",
+  "torch",
+  "torchvision",
+  "torchaudio",
+  "tqdm",
+  "pyyaml",
+  "joblib",
+  "rich",
+  "typer",
+  "requests",
+  "nbformat",
+  "jupyter",
+  "ipykernel"
+]
+
+[project.optional-dependencies]
+experiment = ["wandb", "mlflow", "optuna"]
+boosting = ["xgboost", "lightgbm"]
+serving = ["streamlit", "fastapi", "uvicorn"]
+dev = ["pytest", "ruff"]
+
+[project.scripts]
+das-download = "das_geohazard.data_download:app"
+das-inspect-hdf5 = "das_geohazard.data_io:inspect_cli"
+das-create-synthetic = "das_geohazard.synthetic:app"
+das-run-early-warning = "das_geohazard.early_warning:demo_app"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"

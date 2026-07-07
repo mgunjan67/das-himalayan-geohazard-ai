@@ -1,0 +1,236 @@
+{
+  "created_at": "2026-07-04T08:38:57.321546+00:00",
+  "sequence_dataset": "data\\processed\\hollin_hill\\sequence_windows_30min.npz",
+  "base_dataset": "data\\processed\\hollin_hill\\dl_windows_300s_5min.npz",
+  "brienz_encoder": "models\\checkpoints\\hollin_hill_brienz_transfer\\residual_cnn_brienz_autoencoder_encoder.pt",
+  "hollin_supervised_checkpoint": "models\\checkpoints\\hollin_hill_dl\\residual_cnn.pt",
+  "models": [
+    "frozen_residual_gru",
+    "frozen_residual_gru_rain"
+  ],
+  "initializations": [
+    "random",
+    "brienz_autoencoder",
+    "hollin_supervised"
+  ],
+  "embedding_manifest": [
+    {
+      "initialization": "random",
+      "embedding_path": "models\\checkpoints\\hollin_hill_sequence_frozen_encoder_transfer\\random_window_embeddings.npy",
+      "shape": [
+        5244,
+        64
+      ]
+    },
+    {
+      "initialization": "brienz_autoencoder",
+      "embedding_path": "models\\checkpoints\\hollin_hill_sequence_frozen_encoder_transfer\\brienz_autoencoder_window_embeddings.npy",
+      "shape": [
+        5244,
+        64
+      ]
+    },
+    {
+      "initialization": "hollin_supervised",
+      "embedding_path": "models\\checkpoints\\hollin_hill_sequence_frozen_encoder_transfer\\hollin_supervised_window_embeddings.npy",
+      "shape": [
+        5244,
+        64
+      ]
+    }
+  ],
+  "epochs": 20,
+  "batch_size": 128,
+  "hidden_dim": 64,
+  "random_seed": 42,
+  "split": {
+    "train_sections": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "validation_sections": [
+      5
+    ],
+    "test_sections": [
+      6
+    ]
+  },
+  "n_sequences": 5064,
+  "sequence_length": 6,
+  "device": "cpu",
+  "test_metrics": [
+    {
+      "feature_set": "frozen_residual_sequence",
+      "model": "frozen_residual_gru_brienz_autoencoder",
+      "architecture": "frozen_residual_gru",
+      "initialization": "brienz_autoencoder",
+      "split": "test",
+      "model_path": "models\\checkpoints\\hollin_hill_sequence_frozen_encoder_transfer\\frozen_residual_gru_brienz_autoencoder.pt",
+      "embedding_path": "models\\checkpoints\\hollin_hill_sequence_frozen_encoder_transfer\\brienz_autoencoder_window_embeddings.npy",
+      "n_rows": 844,
+      "positive_fraction": 0.2381516587677725,
+      "sequence_length": 6,
+      "best_epoch": 9,
+      "device": "cpu",
+      "accuracy": 0.8921800947867299,
+      "balanced_accuracy": 0.8522898725656323,
+      "precision": 0.7722772277227723,
+      "recall": 0.7761194029850746,
+      "f1": 0.7741935483870968,
+      "brier": 0.08808843046426773,
+      "roc_auc": 0.944886763693198,
+      "average_precision": 0.8208809136491587
+    },
+    {
+      "feature_set": "frozen_residual_sequence",
+      "model": "frozen_residual_gru_hollin_supervised",
+      "architecture": "frozen_residual_gru",
+      "initialization": "hollin_supervised",
+      "split": "test",
+      "model_path": "models\\checkpoints\\hollin_hill_sequence_frozen_encoder_transfer\\frozen_residual_gru_hollin_supervised.pt",
+      "embedding_path": "models\\checkpoints\\hollin_hill_sequence_frozen_encoder_transfer\\hollin_supervised_window_embeddings.npy",
+      "n_rows": 844,
+      "positive_fraction": 0.2381516587677725,
+      "sequence_length": 6,
+      "best_epoch": 14,
+      "device": "cpu",
+      "accuracy": 0.6042654028436019,
+      "balanced_accuracy": 0.4598469549608103,
+      "precision": 0.178743961352657,
+      "recall": 0.18407960199004975,
+      "f1": 0.18137254901960784,
+      "brier": 0.3505207896232605,
+      "roc_auc": 0.6504182044675535,
+      "average_precision": 0.37355004848721685
+    },
+    {
+      "feature_set": "frozen_residual_sequence",
+      "model": "frozen_residual_gru_random",
+      "architecture": "frozen_residual_gru",
+      "initialization": "random",
+      "split": "test",
+      "model_path": "models\\checkpoints\\hollin_hill_sequence_frozen_encoder_transfer\\frozen_residual_gru_random.pt",
+      "embedding_path": "models\\checkpoints\\hollin_hill_sequence_frozen_encoder_transfer\\random_window_embeddings.npy",
+      "n_rows": 844,
+      "positive_fraction": 0.2381516587677725,
+      "sequence_length": 6,
+      "best_epoch": 10,
+      "device": "cpu",
+      "accuracy": 0.6327014218009479,
+      "balanced_accuracy": 0.6118861369667989,
+      "precision": 0.3392330383480826,
+      "recall": 0.572139303482587,
+      "f1": 0.42592592592592593,
+      "brier": 0.18918853998184204,
+      "roc_auc": 0.7474911600628273,
+      "average_precision": 0.6194728869779459
+    },
+    {
+      "feature_set": "frozen_residual_sequence_rain",
+      "model": "frozen_residual_gru_rain_brienz_autoencoder",
+      "architecture": "frozen_residual_gru_rain",
+      "initialization": "brienz_autoencoder",
+      "split": "test",
+      "model_path": "models\\checkpoints\\hollin_hill_sequence_frozen_encoder_transfer\\frozen_residual_gru_rain_brienz_autoencoder.pt",
+      "embedding_path": "models\\checkpoints\\hollin_hill_sequence_frozen_encoder_transfer\\brienz_autoencoder_window_embeddings.npy",
+      "n_rows": 844,
+      "positive_fraction": 0.2381516587677725,
+      "sequence_length": 6,
+      "best_epoch": 20,
+      "device": "cpu",
+      "accuracy": 0.957345971563981,
+      "balanced_accuracy": 0.9720062208398134,
+      "precision": 0.8481012658227848,
+      "recall": 1.0,
+      "f1": 0.9178082191780822,
+      "brier": 0.024399595335125923,
+      "roc_auc": 0.9981043460767701,
+      "average_precision": 0.9937066055826469
+    },
+    {
+      "feature_set": "frozen_residual_sequence_rain",
+      "model": "frozen_residual_gru_rain_hollin_supervised",
+      "architecture": "frozen_residual_gru_rain",
+      "initialization": "hollin_supervised",
+      "split": "test",
+      "model_path": "models\\checkpoints\\hollin_hill_sequence_frozen_encoder_transfer\\frozen_residual_gru_rain_hollin_supervised.pt",
+      "embedding_path": "models\\checkpoints\\hollin_hill_sequence_frozen_encoder_transfer\\hollin_supervised_window_embeddings.npy",
+      "n_rows": 844,
+      "positive_fraction": 0.2381516587677725,
+      "sequence_length": 6,
+      "best_epoch": 20,
+      "device": "cpu",
+      "accuracy": 0.7464454976303317,
+      "balanced_accuracy": 0.558289423798581,
+      "precision": 0.43010752688172044,
+      "recall": 0.19900497512437812,
+      "f1": 0.272108843537415,
+      "brier": 0.23389671742916107,
+      "roc_auc": 0.712518279519974,
+      "average_precision": 0.4500096806985187
+    },
+    {
+      "feature_set": "frozen_residual_sequence_rain",
+      "model": "frozen_residual_gru_rain_random",
+      "architecture": "frozen_residual_gru_rain",
+      "initialization": "random",
+      "split": "test",
+      "model_path": "models\\checkpoints\\hollin_hill_sequence_frozen_encoder_transfer\\frozen_residual_gru_rain_random.pt",
+      "embedding_path": "models\\checkpoints\\hollin_hill_sequence_frozen_encoder_transfer\\random_window_embeddings.npy",
+      "n_rows": 844,
+      "positive_fraction": 0.2381516587677725,
+      "sequence_length": 6,
+      "best_epoch": 20,
+      "device": "cpu",
+      "accuracy": 0.9632701421800948,
+      "balanced_accuracy": 0.9741842885107898,
+      "precision": 0.8695652173913043,
+      "recall": 0.9950248756218906,
+      "f1": 0.9280742459396751,
+      "brier": 0.02858695760369301,
+      "roc_auc": 0.9948933404517072,
+      "average_precision": 0.9836761471587634
+    }
+  ],
+  "comparisons": [
+    {
+      "architecture": "frozen_residual_gru",
+      "reference": "random",
+      "candidate": "brienz_autoencoder",
+      "delta_average_precision": 0.20140802667121283,
+      "delta_balanced_accuracy": 0.24040373559883332,
+      "delta_f1": 0.3482676224611708,
+      "delta_brier": -0.10110010951757431
+    },
+    {
+      "architecture": "frozen_residual_gru",
+      "reference": "hollin_supervised",
+      "candidate": "brienz_autoencoder",
+      "delta_average_precision": 0.44733086516194187,
+      "delta_balanced_accuracy": 0.392442917604822,
+      "delta_f1": 0.5928209993674889,
+      "delta_brier": -0.26243235915899277
+    },
+    {
+      "architecture": "frozen_residual_gru_rain",
+      "reference": "random",
+      "candidate": "brienz_autoencoder",
+      "delta_average_precision": 0.010030458423883504,
+      "delta_balanced_accuracy": -0.0021780676709763913,
+      "delta_f1": -0.010266026761592939,
+      "delta_brier": -0.004187362268567085
+    },
+    {
+      "architecture": "frozen_residual_gru_rain",
+      "reference": "hollin_supervised",
+      "candidate": "brienz_autoencoder",
+      "delta_average_precision": 0.5436969248841281,
+      "delta_balanced_accuracy": 0.4137167970412323,
+      "delta_f1": 0.6456993756406673,
+      "delta_brier": -0.20949712209403515
+    }
+  ],
+  "claim_boundary": "This is a frozen encoder transfer ablation. Brienz autoencoder weights are not updated on Hollin tensors; only the temporal GRU/head is trained with Hollin labels."
+}

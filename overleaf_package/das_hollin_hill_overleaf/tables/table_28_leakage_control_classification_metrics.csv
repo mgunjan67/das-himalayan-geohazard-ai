@@ -1,0 +1,4 @@
+feature_set,model,balanced_accuracy,precision,recall,f1,roc_auc,average_precision,brier
+rainfall_only,logistic_regression_control,0.995,0.971,1.000,0.985,0.999,0.998,0.010
+event_clock_only,logistic_regression_control,0.666,0.363,0.736,0.486,0.596,0.260,0.245
+rainfall_plus_event_clock,logistic_regression_control,0.995,0.971,1.000,0.985,0.999,0.998,0.010

@@ -1,0 +1,19 @@
+{
+  "created_at": "2026-07-06T17:21:43.307811+00:00",
+  "input_dir": "data\\raw\\brienz_collapse_window\\data\\input\\input_pixelate",
+  "n_input_h5": 31,
+  "total_size_bytes": 1066661888,
+  "total_size_gib": 0.9934062957763672,
+  "time_start": "2023-06-14T01:46:11.520000",
+  "time_end": "2023-06-16T22:02:11.520000",
+  "hdf5_dataset": "csd_phase_pixelated",
+  "shape": "400x3x64x448",
+  "prediction_stride_seconds": 20.48,
+  "c2_threshold": 0.75,
+  "outputs": {
+    "file_metrics": "reports\\metrics\\brienz_collapse_window_file_metrics.csv",
+    "daily_summary": "reports\\metrics\\brienz_collapse_window_daily_summary.csv",
+    "table": "reports\\tables\\table_34_brienz_collapse_window_audit.csv"
+  },
+  "claim_boundary": "This is a Brienz collapse-window acquisition and detector-output audit. It supports external DAS mass-movement context but is not direct Hollin Hill operational DAS-only landslide prediction validation."
+}

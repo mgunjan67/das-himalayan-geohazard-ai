@@ -1,0 +1,67 @@
+dataset: hollin_hill
+timezone: UTC
+review_status:
+  status: accepted_for_current_benchmark
+  reviewed_by: project_owner
+  reviewed_on: "2026-07-02"
+  note: >
+    Phase-evidence figures in reports/figures/hollin_hill_phase_evidence were
+    reviewed and the current approximate phase boundaries were accepted for the
+    current retrospective warning benchmark. These labels remain approximate
+    literature-derived labels and should be described that way in publication.
+source_note: >
+  Approximate literature-derived phase labels for retrospective warning evaluation.
+  Timings are anchored to Ouellet et al. (2024), Nature Communications, not to
+  manual dense relabeling of every DAS window. Use these for first-pass alert
+  metrics and revise after reproducing the original highlighted sequence figures.
+source_references:
+  - https://www.nature.com/articles/s41467-024-50604-6
+  - https://zenodo.org/records/8356348
+  - https://github.com/smouellet/hhdas
+phase_definitions:
+  - name: background
+    start: "2021-01-12T11:38:10"
+    end: "2021-01-13T12:00:00"
+    role: pre_rainfall_baseline
+    basis: "Before the reported 1.5-day rainfall period."
+  - name: rainfall_loading
+    start: "2021-01-13T12:00:00"
+    end: "2021-01-13T20:00:00"
+    role: pre_deformation_warning_window
+    basis: "Rainfall begins January 13 at noon; head-scarp strain onset is reported after about 8 hours of rainfall."
+  - name: head_scarp_initiation
+    start: "2021-01-13T20:00:00"
+    end: "2021-01-14T03:00:00"
+    role: early_deformation
+    basis: "Approximate onset at the head scarp after about 8 hours of rainfall."
+  - name: rupture_triggering
+    start: "2021-01-14T03:00:00"
+    end: "2021-01-14T12:00:00"
+    role: primary_warning_target
+    basis: "Rupture-zone triggering is reported around January 14 at 03:00, with minimum strain-rate around 12:00."
+  - name: retrogression_and_peak_deformation
+    start: "2021-01-14T12:00:00"
+    end: "2021-01-14T15:00:00"
+    role: active_movement
+    basis: "Retrogressive strain-rate front propagates upslope over roughly 12 hours from rupture triggering."
+  - name: post_peak_stabilization
+    start: "2021-01-14T15:00:00"
+    end: "2021-01-15T14:39:59"
+    role: stabilization_recovery
+    basis: "Final sequence includes rupture-zone stabilization and gradual scarp strain until acquisition end."
+critical_events:
+  rainfall_start:
+    time: "2021-01-13T12:00:00"
+    description: "Start of reported rainfall period."
+  approximate_head_scarp_onset:
+    time: "2021-01-13T20:00:00"
+    description: "Approximate head-scarp strain onset after about 8 hours of rainfall."
+  rupture_zone_triggering:
+    time: "2021-01-14T03:00:00"
+    description: "Approximate triggering of rupture zone."
+  peak_rupture_zone_strain_rate:
+    time: "2021-01-14T12:00:00"
+    description: "Reported time of minimum strain-rate at the rupture zone."
+warning_targets:
+  first_watch_before: approximate_head_scarp_onset
+  first_warning_before: rupture_zone_triggering

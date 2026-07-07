@@ -1,0 +1,7 @@
+feature_set,model,n_alerts,false_alerts_before_rainfall,lead_hours_first_watch_to_head_scarp_onset,lead_hours_first_warning_to_rupture,time_under_warning_hours
+frozen_residual_sequence_rain,frozen_residual_gru_rain_brienz_autoencoder,16,0,2.35,9.35,19.33
+frozen_residual_sequence_rain,frozen_residual_gru_rain_random,15,0,2.35,9.35,18.75
+frozen_residual_sequence,frozen_residual_gru_brienz_autoencoder,14,0,2.26,7.76,15.25
+frozen_residual_sequence,frozen_residual_gru_random,19,0,2.43,6.43,12.83
+frozen_residual_sequence,frozen_residual_gru_hollin_supervised,7,0,NA,NA,7.33
+frozen_residual_sequence_rain,frozen_residual_gru_rain_hollin_supervised,5,0,NA,NA,3.75

@@ -1,0 +1,7 @@
+feature_set,model,initialization,balanced_accuracy,precision,recall,f1,roc_auc,average_precision,brier
+frozen_residual_sequence,frozen_residual_gru_brienz_autoencoder,brienz_autoencoder,0.852,0.772,0.776,0.774,0.945,0.821,0.088
+frozen_residual_sequence,frozen_residual_gru_hollin_supervised,hollin_supervised,0.460,0.179,0.184,0.181,0.650,0.374,0.351
+frozen_residual_sequence,frozen_residual_gru_random,random,0.612,0.339,0.572,0.426,0.747,0.619,0.189
+frozen_residual_sequence_rain,frozen_residual_gru_rain_brienz_autoencoder,brienz_autoencoder,0.972,0.848,1.000,0.918,0.998,0.994,0.024
+frozen_residual_sequence_rain,frozen_residual_gru_rain_hollin_supervised,hollin_supervised,0.558,0.430,0.199,0.272,0.713,0.450,0.234
+frozen_residual_sequence_rain,frozen_residual_gru_rain_random,random,0.974,0.870,0.995,0.928,0.995,0.984,0.029

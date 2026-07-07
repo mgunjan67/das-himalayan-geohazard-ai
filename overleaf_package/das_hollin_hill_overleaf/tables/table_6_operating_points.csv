@@ -1,0 +1,8 @@
+method,watch_threshold,warning_threshold,min_rain_6h_mm,false_alerts_before_rainfall,lead_hours_first_warning_to_rupture,time_under_warning_hours
+baseline_das_rain,2.50,3.50,1.00,0,3.58,12.30
+ml_das_only_hist_gradient_boosting,0.35,0.45,1.00,0,8.59,9.97
+ml_das_only_logistic_regression,0.25,0.45,1.00,0,6.46,20.88
+ml_das_only_random_forest,0.25,0.45,0.50,0,13.46,32.38
+ml_das_rain_hist_gradient_boosting,0.25,0.45,0.00,0,6.96,17.52
+ml_das_rain_logistic_regression,0.25,0.55,0.00,0,9.46,17.90
+ml_das_rain_random_forest,0.25,0.55,0.00,0,6.96,17.52

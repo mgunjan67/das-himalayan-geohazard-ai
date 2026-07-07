@@ -1,0 +1,26 @@
+sampling_rate: 200.0
+window_seconds: 5.0
+overlap: 0.5
+detrend: linear
+demean: true
+normalization: robust_zscore
+bandpass_filters:
+  glacier_runoff: [0.1, 5.0]
+  landslide: [0.001, 1.0]
+  icequake: [10.0, 100.0]
+  seismic: [1.0, 20.0]
+sta_lta:
+  sta_seconds: 0.5
+  lta_seconds: 5.0
+  trigger_on: 3.0
+  trigger_off: 1.5
+psd:
+  nperseg: 512
+  noverlap: 256
+spectrogram:
+  nperseg: 256
+  noverlap: 192
+notch:
+  enabled: false
+  frequencies_hz: [50.0, 60.0]
+  quality_factor: 30.0

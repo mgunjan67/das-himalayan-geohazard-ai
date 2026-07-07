@@ -1,0 +1,5 @@
+feature_set,model,watch_threshold,warning_threshold,min_rain_6h_mm,false_alerts_before_rainfall,lead_hours_first_warning_to_rupture,time_under_warning_hours
+ensemble,all_stacked_logistic,0.15,0.45,0.00,0,6.85,16.75
+ensemble,das_only_equal_average,0.15,0.45,0.50,0,6.51,5.08
+ensemble,rain_equal_average,0.15,0.65,0.00,0,9.35,15.42
+ensemble,rain_stacked_logistic,0.15,0.35,0.00,0,6.85,16.75

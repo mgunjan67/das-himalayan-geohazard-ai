@@ -1,0 +1,5 @@
+feature_set,model,initialization,balanced_accuracy,precision,recall,f1,roc_auc,average_precision,brier
+das_sequence_residual,residual_sequence_cnn_gru_brienz_autoencoder,brienz_autoencoder,0.541,0.326,0.229,0.269,0.580,0.274,0.269
+das_sequence_residual,residual_sequence_cnn_gru_scratch,scratch,0.695,0.478,0.592,0.529,0.827,0.666,0.194
+das_sequence_residual_rain,residual_sequence_cnn_gru_rain_brienz_autoencoder,brienz_autoencoder,0.725,0.803,0.488,0.607,0.915,0.779,0.128
+das_sequence_residual_rain,residual_sequence_cnn_gru_rain_scratch,scratch,0.612,0.350,0.537,0.424,0.741,0.546,0.276

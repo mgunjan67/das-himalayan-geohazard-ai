@@ -1,0 +1,5 @@
+feature_set,model,n_alerts,false_alerts_before_rainfall,lead_hours_first_watch_to_head_scarp_onset,lead_hours_first_warning_to_rupture,time_under_warning_hours
+das_tensor,residual_cnn,10,0,2.51,9.51,10.50
+das_tensor_rain,hybrid_cnn_rain,15,0,2.35,9.35,16.17
+das_tensor_rain,hybrid_residual_cnn_rain,13,0,2.26,6.10,11.92
+das_tensor,compact_cnn,5,0,0.35,NA,4.33

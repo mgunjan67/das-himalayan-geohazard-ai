@@ -1,0 +1,3 @@
+feature_set,model,n_alerts,false_alerts_before_rainfall,lead_hours_first_watch_to_head_scarp_onset,lead_hours_first_warning_to_rupture,time_under_warning_hours
+das_sequence_rain,sequence_cnn_gru_rain,13,0,2.35,9.35,15.75
+das_sequence,sequence_cnn_gru,5,0,1.76,NA,4.50

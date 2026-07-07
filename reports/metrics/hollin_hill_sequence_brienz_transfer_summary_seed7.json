@@ -1,0 +1,86 @@
+{
+  "created_at": "2026-07-04T09:44:21.761951+00:00",
+  "sequence_dataset": "data\\processed\\hollin_hill\\sequence_windows_30min.npz",
+  "base_dataset": "data\\processed\\hollin_hill\\dl_windows_300s_5min.npz",
+  "brienz_dataset": "data\\processed\\brienz_envidat\\raw_waterfall_tensors_300s.npz",
+  "pretrained_encoder": "models\\checkpoints\\hollin_hill_brienz_transfer\\residual_cnn_brienz_autoencoder_encoder.pt",
+  "models": [
+    "residual_sequence_cnn_gru_rain"
+  ],
+  "fine_tune_epochs": 8,
+  "freeze_encoder_epochs": 1,
+  "batch_size": 48,
+  "hidden_dim": 64,
+  "random_seed": 7,
+  "split": {
+    "train_sections": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "validation_sections": [
+      5
+    ],
+    "test_sections": [
+      6
+    ]
+  },
+  "n_sequences": 5064,
+  "sequence_length": 6,
+  "device": "cuda",
+  "test_metrics": [
+    {
+      "feature_set": "das_sequence_residual_rain",
+      "model": "residual_sequence_cnn_gru_rain_brienz_autoencoder",
+      "architecture": "residual_sequence_cnn_gru_rain",
+      "initialization": "brienz_autoencoder",
+      "split": "test",
+      "model_path": "models\\checkpoints\\hollin_hill_sequence_brienz_transfer_seed7\\residual_sequence_cnn_gru_rain_brienz_autoencoder.pt",
+      "n_rows": 844,
+      "positive_fraction": 0.2381516587677725,
+      "sequence_length": 6,
+      "best_epoch": 2,
+      "device": "cuda",
+      "accuracy": 0.7381516587677726,
+      "balanced_accuracy": 0.7751406265716518,
+      "precision": 0.4722222222222222,
+      "recall": 0.845771144278607,
+      "f1": 0.6060606060606061,
+      "brier": 0.1648283749818802,
+      "roc_auc": 0.8760551828725733,
+      "average_precision": 0.7376209746220299
+    },
+    {
+      "feature_set": "das_sequence_residual_rain",
+      "model": "residual_sequence_cnn_gru_rain_scratch",
+      "architecture": "residual_sequence_cnn_gru_rain",
+      "initialization": "scratch",
+      "split": "test",
+      "model_path": "models\\checkpoints\\hollin_hill_sequence_brienz_transfer_seed7\\residual_sequence_cnn_gru_rain_scratch.pt",
+      "n_rows": 844,
+      "positive_fraction": 0.2381516587677725,
+      "sequence_length": 6,
+      "best_epoch": 1,
+      "device": "cuda",
+      "accuracy": 0.707345971563981,
+      "balanced_accuracy": 0.6745549081961886,
+      "precision": 0.4212328767123288,
+      "recall": 0.6119402985074627,
+      "f1": 0.49898580121703856,
+      "brier": 0.242662712931633,
+      "roc_auc": 0.7179189588604411,
+      "average_precision": 0.46717636993358524
+    }
+  ],
+  "transfer_deltas": [
+    {
+      "architecture": "residual_sequence_cnn_gru_rain",
+      "delta_average_precision": 0.27044460468844467,
+      "delta_balanced_accuracy": 0.10058571837546326,
+      "delta_f1": 0.10707480484356752,
+      "delta_brier": -0.07783433794975281
+    }
+  ],
+  "claim_boundary": "This tests cross-site Brienz self-supervised initialization for Hollin Hill temporal sequence models. It is a representation-transfer result, not a multi-event operational deployment."
+}

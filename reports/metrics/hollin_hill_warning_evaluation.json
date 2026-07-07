@@ -1,0 +1,90 @@
+{
+  "dataset": "hollin_hill",
+  "phase_config": "configs\\hollin_hill_event_phases.yaml",
+  "phase_source_note": "Approximate literature-derived phase labels for retrospective warning evaluation. Timings are anchored to Ouellet et al. (2024), Nature Communications, not to manual dense relabeling of every DAS window. Use these for first-pass alert metrics and revise after reproducing the original highlighted sequence figures.\n",
+  "timeline_rows": 8718,
+  "timeline_step_seconds_median": 30.0,
+  "state_counts": {
+    "normal": 6501,
+    "warning": 1486,
+    "watch": 731
+  },
+  "n_alerts": 16,
+  "n_watch_alerts": 8,
+  "n_warning_alerts": 8,
+  "false_alerts_before_rainfall": 0,
+  "first_watch_or_warning": "2021-01-13T16:01:09",
+  "first_warning": "2021-01-13T23:25:09",
+  "first_watch_before_head_scarp_onset": "2021-01-13T16:01:09",
+  "first_warning_before_rupture": "2021-01-13T23:25:09",
+  "lead_hours_first_watch_to_head_scarp_onset": 3.9808333333333334,
+  "lead_hours_first_warning_to_rupture": 3.5808333333333335,
+  "lead_hours_first_warning_to_peak_strain_rate": 12.580833333333333,
+  "phase_metrics": [
+    {
+      "phase": "background",
+      "duration_hours": 24.35,
+      "time_under_watch_or_warning_hours": 0.0,
+      "time_under_warning_hours": 0.0,
+      "max_risk_score": 5.693932950573116,
+      "mean_risk_score": 0.973153232644385,
+      "max_rain_6h_mm": 0.0,
+      "n_alerts": 0
+    },
+    {
+      "phase": "rainfall_loading",
+      "duration_hours": 8.0,
+      "time_under_watch_or_warning_hours": 0.23333333333333334,
+      "time_under_warning_hours": 0.0,
+      "max_risk_score": 5.613551066080967,
+      "mean_risk_score": 0.8351665492209795,
+      "max_rain_6h_mm": 2.11,
+      "n_alerts": 1
+    },
+    {
+      "phase": "head_scarp_initiation",
+      "duration_hours": 5.516666666666667,
+      "time_under_watch_or_warning_hours": 0.075,
+      "time_under_warning_hours": 0.041666666666666664,
+      "max_risk_score": 4.355089458190678,
+      "mean_risk_score": 1.2847208086037634,
+      "max_rain_6h_mm": 5.140000000000001,
+      "n_alerts": 1
+    },
+    {
+      "phase": "rupture_triggering",
+      "duration_hours": 9.0,
+      "time_under_watch_or_warning_hours": 8.841666666666667,
+      "time_under_warning_hours": 6.108333333333333,
+      "max_risk_score": 6.346235822795239,
+      "mean_risk_score": 3.9826492707233347,
+      "max_rain_6h_mm": 9.6,
+      "n_alerts": 6
+    },
+    {
+      "phase": "retrogression_and_peak_deformation",
+      "duration_hours": 3.0,
+      "time_under_watch_or_warning_hours": 3.0,
+      "time_under_warning_hours": 3.0,
+      "max_risk_score": 6.720025483103762,
+      "mean_risk_score": 5.246445810588395,
+      "max_rain_6h_mm": 9.96,
+      "n_alerts": 2
+    },
+    {
+      "phase": "post_peak_stabilization",
+      "duration_hours": 22.783333333333335,
+      "time_under_watch_or_warning_hours": 6.325,
+      "time_under_warning_hours": 3.2333333333333334,
+      "max_risk_score": 5.676196324599562,
+      "mean_risk_score": 2.2853056643868435,
+      "max_rain_6h_mm": 7.26,
+      "n_alerts": 6
+    }
+  ],
+  "interpretation_limits": [
+    "Event-phase timestamps are approximate literature-derived intervals, not dense expert labels.",
+    "Positive lead time means the alert preceded the approximate event time; negative lead time means it lagged.",
+    "These metrics evaluate retrospective replay behavior, not operational deployment performance."
+  ]
+}

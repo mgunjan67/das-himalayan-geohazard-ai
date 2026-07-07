@@ -1,0 +1,30 @@
+classical_models:
+  - LogisticRegression
+  - RandomForestClassifier
+  - GradientBoostingClassifier
+  - HistGradientBoostingClassifier
+  - SVM
+  - XGBoost_if_installed
+regression_models:
+  - RandomForestRegressor
+  - GradientBoostingRegressor
+  - HistGradientBoostingRegressor
+deep_models:
+  - 1D_CNN
+  - 2D_CNN_waterfall
+  - ResNet18_1channel
+  - CNN_LSTM_CRNN
+  - Transformer_encoder_time_channel
+training:
+  batch_size: 16
+  epochs: 5
+  learning_rate: 0.001
+  early_stopping_patience: 3
+  class_weighting: balanced
+  random_seed: 42
+  device: auto
+  laptop_mode: true
+splitting:
+  strategy: temporal
+  test_fraction: 0.2
+  group_aware_when_available: true

@@ -1,0 +1,55 @@
+default_dataset: figshare_event
+datasets:
+  figshare_event:
+    dataset_name: Comprehensive Dataset for Event Classification Using DAS Systems
+    source: Figshare / Scientific Data
+    url: https://springernature.figshare.com/articles/dataset/Comprehensive_Dataset_for_Event_Classification_Using_Distributed_Acoustic_Sensing_DAS_Systems/27004732
+    api_url: https://api.figshare.com/v2/articles/27004732
+    local_raw_path: data/raw/figshare_event
+    local_processed_path: data/processed/figshare_event
+    max_download_gb: 2
+    expected_format: HDF5, event-labeled folders, OptaSense-compatible paths possible
+    manual_access_required: false
+    notes: Default practical labeled dataset. Downloader tries Figshare API file links and records manual steps if links are unavailable or too large.
+  pubdas_sample:
+    dataset_name: PubDAS safe subset
+    source: IRIS/FDSN and Globus PubDAS
+    url: https://ds.iris.edu/mda/
+    globus_url: https://app.globus.org/file-manager?origin_id=706e304c-5def-11ec-9b5c-f9dfb1abb183&origin_path=%2F
+    local_raw_path: data/raw/pubdas
+    local_processed_path: data/processed/pubdas
+    max_download_gb: 2
+    expected_format: MiniSEED, HDF5, station/channel archive subsets
+    manual_access_required: true
+    notes: PubDAS is very large. Use explicit station/time subsets only; never mirror the full repository.
+  hollin_hill_manual:
+    dataset_name: Hollin Hill landslide DAS
+    source: Nature Communications landslide DAS reference
+    url: https://www.nature.com/articles/s41467-024-50604-6
+    local_raw_path: data/raw/hollin_hill
+    local_processed_path: data/processed/hollin_hill
+    max_download_gb: 2
+    expected_format: HDF5 or OptaSense-style DAS files placed manually
+    manual_access_required: true
+    notes: Manual-access workflow. Place files under data/raw/hollin_hill/.
+  albula_rhonegletscher_manual:
+    dataset_name: Albula River / Rhonegletscher DAS
+    source: arXiv and IOP cryoseismic/runoff reference
+    url: https://arxiv.org/abs/2503.20681
+    iop_url: https://iopscience.iop.org/article/10.1088/3049-4753/ae375b
+    local_raw_path: data/raw/albula_rhonegletscher
+    local_processed_path: data/processed/albula_rhonegletscher
+    max_download_gb: 2
+    expected_format: HDF5 files placed manually
+    manual_access_required: true
+    notes: Request or manually download data and place files under data/raw/albula_rhonegletscher/.
+  synthetic:
+    dataset_name: Synthetic mini-DAS test dataset
+    source: Generated locally for pipeline testing only
+    url: null
+    local_raw_path: data/raw/synthetic
+    local_processed_path: data/processed/synthetic
+    max_download_gb: 0.1
+    expected_format: HDF5
+    manual_access_required: false
+    notes: Synthetic data is not real scientific evidence and must only be used for software tests and demonstrations.

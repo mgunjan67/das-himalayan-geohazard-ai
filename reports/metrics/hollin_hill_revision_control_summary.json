@@ -1,0 +1,10 @@
+{
+  "caveat": "Rainfall-only MLP and temporal GRU controls use the same section-held-out, same-event split. They are chronology-confounding diagnostics, not deployable independent validation.",
+  "outputs": {
+    "metrics": "reports\\metrics\\hollin_hill_rainfall_temporal_ablation_metrics.csv",
+    "predictions": "reports\\metrics\\hollin_hill_rainfall_temporal_ablation_predictions.csv",
+    "history": "reports\\metrics\\hollin_hill_rainfall_temporal_ablation_history.csv",
+    "timestamp_metrics": "reports\\metrics\\hollin_hill_unique_timestamp_control_metrics.csv",
+    "alert_burden": "reports\\metrics\\hollin_hill_alert_burden_metrics.csv"
+  }
+}

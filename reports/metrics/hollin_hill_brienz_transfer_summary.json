@@ -1,0 +1,117 @@
+{
+  "created_at": "2026-07-04T05:12:09.335291+00:00",
+  "hollin_dataset": "data\\processed\\hollin_hill\\dl_windows_300s_5min.npz",
+  "brienz_dataset": "data\\processed\\brienz_envidat\\raw_waterfall_tensors_300s.npz",
+  "models": [
+    "compact_cnn",
+    "residual_cnn"
+  ],
+  "pretrain_epochs": 8,
+  "fine_tune_epochs": 8,
+  "split": {
+    "train_sections": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "validation_sections": [
+      5
+    ],
+    "test_sections": [
+      6
+    ]
+  },
+  "n_brienz_pretrain_tensors": 1080,
+  "n_hollin_windows": 5244,
+  "device": "cpu",
+  "test_metrics": [
+    {
+      "model": "compact_cnn",
+      "initialization": "brienz_autoencoder",
+      "split": "test",
+      "model_path": "models\\checkpoints\\hollin_hill_brienz_transfer\\compact_cnn_brienz_autoencoder.pt",
+      "n_rows": 874,
+      "positive_fraction": 0.2414187643020595,
+      "best_epoch": 1,
+      "device": "cpu",
+      "accuracy": 0.7597254004576659,
+      "balanced_accuracy": 0.610609537289214,
+      "precision": 0.5037037037037037,
+      "recall": 0.3222748815165877,
+      "f1": 0.3930635838150289,
+      "brier": 0.15587693452835083,
+      "roc_auc": 0.7455769766893268,
+      "average_precision": 0.5564813743639798
+    },
+    {
+      "model": "compact_cnn",
+      "initialization": "scratch",
+      "split": "test",
+      "model_path": "models\\checkpoints\\hollin_hill_brienz_transfer\\compact_cnn_scratch.pt",
+      "n_rows": 874,
+      "positive_fraction": 0.2414187643020595,
+      "best_epoch": 2,
+      "device": "cpu",
+      "accuracy": 0.8203661327231121,
+      "balanced_accuracy": 0.629577605741531,
+      "precision": 0.9821428571428571,
+      "recall": 0.26066350710900477,
+      "f1": 0.41198501872659177,
+      "brier": 0.15596872568130493,
+      "roc_auc": 0.75747893032532,
+      "average_precision": 0.6090052695401746
+    },
+    {
+      "model": "residual_cnn",
+      "initialization": "brienz_autoencoder",
+      "split": "test",
+      "model_path": "models\\checkpoints\\hollin_hill_brienz_transfer\\residual_cnn_brienz_autoencoder.pt",
+      "n_rows": 874,
+      "positive_fraction": 0.2414187643020595,
+      "best_epoch": 1,
+      "device": "cpu",
+      "accuracy": 0.8066361556064073,
+      "balanced_accuracy": 0.6899952106252636,
+      "precision": 0.6363636363636364,
+      "recall": 0.46445497630331756,
+      "f1": 0.536986301369863,
+      "brier": 0.13517256081104279,
+      "roc_auc": 0.8204413373077997,
+      "average_precision": 0.6640161722242821
+    },
+    {
+      "model": "residual_cnn",
+      "initialization": "scratch",
+      "split": "test",
+      "model_path": "models\\checkpoints\\hollin_hill_brienz_transfer\\residual_cnn_scratch.pt",
+      "n_rows": 874,
+      "positive_fraction": 0.2414187643020595,
+      "best_epoch": 8,
+      "device": "cpu",
+      "accuracy": 0.5926773455377574,
+      "balanced_accuracy": 0.4891953135610788,
+      "precision": 0.22846441947565543,
+      "recall": 0.2890995260663507,
+      "f1": 0.25523012552301255,
+      "brier": 0.3643830120563507,
+      "roc_auc": 0.6332053783963458,
+      "average_precision": 0.30825517630004984
+    }
+  ],
+  "transfer_deltas": [
+    {
+      "model": "compact_cnn",
+      "delta_average_precision": -0.052523895176194824,
+      "delta_balanced_accuracy": -0.018968068452317022,
+      "delta_f1": -0.01892143491156284
+    },
+    {
+      "model": "residual_cnn",
+      "delta_average_precision": 0.35576099592423227,
+      "delta_balanced_accuracy": 0.20079989706418477,
+      "delta_f1": 0.2817561758468505
+    }
+  ],
+  "claim_boundary": "This is a Brienz-to-Hollin DAS-only encoder initialization test. It tests representation transfer, not external validation of Hollin warning lead time."
+}

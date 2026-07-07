@@ -1,0 +1,5 @@
+feature_set,model,n_alerts,false_alerts_before_rainfall,lead_hours_first_watch_to_head_scarp_onset,lead_hours_first_warning_to_rupture,time_under_warning_hours
+ensemble,rain_equal_average,14,0,2.35,9.35,16.83
+ensemble,all_stacked_logistic,14,0,2.01,6.85,16.75
+ensemble,rain_stacked_logistic,13,0,NA,6.85,16.75
+ensemble,das_only_equal_average,10,0,NA,NA,3.92

@@ -1,0 +1,143 @@
+{
+  "started_at": "2026-07-03T18:53:08.574476+00:00",
+  "python": "D:\\das_research\\das-himalayan-geohazard-ai\\.venv\\Scripts\\python.exe",
+  "cwd": "D:\\das_research\\das-himalayan-geohazard-ai",
+  "dry_run": false,
+  "steps": [
+    {
+      "label": "Replay transparent DAS-rain baseline",
+      "command": [
+        "D:\\das_research\\das-himalayan-geohazard-ai\\.venv\\Scripts\\python.exe",
+        "scripts\\run_hollin_hill_baseline_warning.py"
+      ],
+      "started_at": "2026-07-03T18:53:08.574476+00:00",
+      "returncode": 0,
+      "duration_seconds": 5.705,
+      "stdout_tail": "Wrote risk timeline: reports\\metrics\\hollin_hill_baseline_risk_timeline.csv\nWrote alerts: reports\\hollin_hill_baseline_alerts.jsonl (16 alerts)\nWrote warning figure: reports\\figures\\hollin_hill_baseline_warning.png\n",
+      "stderr_tail": "",
+      "ended_at": "2026-07-03T18:53:14.279990+00:00"
+    },
+    {
+      "label": "Evaluate accepted-label warning metrics",
+      "command": [
+        "D:\\das_research\\das-himalayan-geohazard-ai\\.venv\\Scripts\\python.exe",
+        "scripts\\evaluate_hollin_hill_warning.py"
+      ],
+      "started_at": "2026-07-03T18:53:14.279990+00:00",
+      "returncode": 0,
+      "duration_seconds": 6.802,
+      "stdout_tail": "Wrote evaluation metrics: reports\\metrics\\hollin_hill_warning_evaluation.json\nWrote phase timeline: reports\\metrics\\hollin_hill_phase_timeline.csv\nWrote evaluation figure: reports\\figures\\hollin_hill_warning_evaluation.png\nLead hours: WATCH to head scarp=3.9808333333333334, WARNING to rupture=3.5808333333333335\n",
+      "stderr_tail": "",
+      "ended_at": "2026-07-03T18:53:21.082673+00:00"
+    },
+    {
+      "label": "Compare baseline warning families",
+      "command": [
+        "D:\\das_research\\das-himalayan-geohazard-ai\\.venv\\Scripts\\python.exe",
+        "scripts\\compare_hollin_hill_baselines.py"
+      ],
+      "started_at": "2026-07-03T18:53:21.082673+00:00",
+      "returncode": 0,
+      "duration_seconds": 1.465,
+      "stdout_tail": "Wrote baseline comparison: reports\\metrics\\hollin_hill_baseline_comparison.csv\nWrote baseline comparison figure: reports\\figures\\hollin_hill_baseline_comparison.png\n       baseline  n_alerts  false_alerts_before_rainfall  lead_hours_first_watch_to_head_scarp_onset  lead_hours_first_warning_to_rupture\n  rainfall_only        18                             0                                    1.964167                             0.755833\n       das_only        28                             6                                   32.022500                            14.614167\n das_rain_gated        16                             0                                    3.980833                             3.580833\ndas_rain_strict        12                             0                                         NaN                                  NaN\n",
+      "stderr_tail": "",
+      "ended_at": "2026-07-03T18:53:22.548130+00:00"
+    },
+    {
+      "label": "Build calibrated model ensembles",
+      "command": [
+        "D:\\das_research\\das-himalayan-geohazard-ai\\.venv\\Scripts\\python.exe",
+        "scripts\\build_hollin_hill_ensemble.py"
+      ],
+      "started_at": "2026-07-03T18:53:22.548130+00:00",
+      "returncode": 0,
+      "duration_seconds": 1.883,
+      "stdout_tail": "Wrote ensemble metrics: reports\\metrics\\hollin_hill_ensemble_metrics.csv\nWrote ensemble predictions: reports\\metrics\\hollin_hill_ensemble_predictions.csv\nWrote ensemble summary: reports\\metrics\\hollin_hill_ensemble_summary.json\nfeature_set                  model  balanced_accuracy  precision   recall       f1  roc_auc  average_precision        brier\n   ensemble  rain_stacked_logistic           1.000000   1.000000 1.000000 1.000000 1.000000           1.000000 6.734756e-08\n   ensemble   all_stacked_logistic           1.000000   1.000000 1.000000 1.000000 1.000000           1.000000 1.565450e-03\n   ensemble     rain_equal_average           0.985539   0.956522 0.985075 0.970588 0.998073           0.993610 1.639809e-02\n   ensemble das_only_equal_average           0.625310   0.962264 0.253731 0.401575 0.682853           0.521216 1.614336e-01\n",
+      "stderr_tail": "",
+      "ended_at": "2026-07-03T18:53:24.431059+00:00"
+    },
+    {
+      "label": "Replay ensemble warning models",
+      "command": [
+        "D:\\das_research\\das-himalayan-geohazard-ai\\.venv\\Scripts\\python.exe",
+        "scripts\\replay_hollin_hill_sequence_warning.py",
+        "--predictions",
+        "reports\\metrics\\hollin_hill_ensemble_predictions.csv",
+        "--output",
+        "reports\\metrics\\hollin_hill_ensemble_warning_comparison.csv",
+        "--figure-output",
+        "reports\\figures\\hollin_hill_ensemble_warning_comparison.png"
+      ],
+      "started_at": "2026-07-03T18:53:24.431059+00:00",
+      "returncode": 0,
+      "duration_seconds": 1.184,
+      "stdout_tail": "Wrote sequence warning comparison: reports\\metrics\\hollin_hill_ensemble_warning_comparison.csv\nWrote sequence warning figure: reports\\figures\\hollin_hill_ensemble_warning_comparison.png\nfeature_set                  model  n_alerts  false_alerts_before_rainfall  lead_hours_first_watch_to_head_scarp_onset  lead_hours_first_warning_to_rupture  time_under_warning_hours\n   ensemble     rain_equal_average        14                             0                                    2.347500                               9.3475                 16.833333\n   ensemble   all_stacked_logistic        14                             0                                    2.014167                               6.8475                 16.750000\n   ensemble  rain_stacked_logistic        13                             0                                         NaN                               6.8475                 16.750000\n   ensemble das_only_equal_average        10                             0                                         NaN                                  NaN                  3.916667\n",
+      "stderr_tail": "",
+      "ended_at": "2026-07-03T18:53:25.614825+00:00"
+    },
+    {
+      "label": "Analyze ensemble threshold sensitivity",
+      "command": [
+        "D:\\das_research\\das-himalayan-geohazard-ai\\.venv\\Scripts\\python.exe",
+        "scripts\\analyze_hollin_hill_sequence_thresholds.py",
+        "--predictions",
+        "reports\\metrics\\hollin_hill_ensemble_predictions.csv",
+        "--sensitivity-output",
+        "reports\\metrics\\hollin_hill_ensemble_threshold_sensitivity.csv",
+        "--operating-points-output",
+        "reports\\metrics\\hollin_hill_ensemble_operating_points.csv",
+        "--figure-output",
+        "reports\\figures\\hollin_hill_ensemble_threshold_sensitivity.png"
+      ],
+      "started_at": "2026-07-03T18:53:25.614825+00:00",
+      "returncode": 0,
+      "duration_seconds": 2.609,
+      "stdout_tail": "Wrote sequence threshold sensitivity: reports\\metrics\\hollin_hill_ensemble_threshold_sensitivity.csv\nWrote sequence operating points: reports\\metrics\\hollin_hill_ensemble_operating_points.csv\nWrote sequence threshold figure: reports\\figures\\hollin_hill_ensemble_threshold_sensitivity.png\nfeature_set                  model  watch_threshold  warning_threshold  min_rain_6h_mm  false_alerts_before_rainfall  lead_hours_first_warning_to_rupture  time_under_warning_hours\n   ensemble   all_stacked_logistic             0.15               0.45             0.0                             0                             6.847500                 16.750000\n   ensemble das_only_equal_average             0.15               0.45             0.5                             0                             6.514167                  5.083333\n   ensemble     rain_equal_average             0.15               0.65             0.0                             0                             9.347500                 15.416667\n   ensemble  rain_stacked_logistic             0.15               0.35             0.0                             0                             6.847500                 16.750000\n",
+      "stderr_tail": "",
+      "ended_at": "2026-07-03T18:53:28.223382+00:00"
+    },
+    {
+      "label": "Analyze threshold sensitivity and calibration",
+      "command": [
+        "D:\\das_research\\das-himalayan-geohazard-ai\\.venv\\Scripts\\python.exe",
+        "scripts\\analyze_hollin_hill_thresholds.py"
+      ],
+      "started_at": "2026-07-03T18:53:28.223382+00:00",
+      "returncode": 0,
+      "duration_seconds": 13.179,
+      "stdout_tail": "Wrote threshold sensitivity: reports\\metrics\\hollin_hill_threshold_sensitivity.csv\nWrote operating points: reports\\metrics\\hollin_hill_operating_points.csv\nWrote calibration bins: reports\\metrics\\hollin_hill_ml_calibration.csv\nWrote sensitivity figure: reports\\figures\\hollin_hill_threshold_sensitivity.png\nWrote calibration figure: reports\\figures\\hollin_hill_ml_calibration.png\n                            method  watch_threshold  warning_threshold  min_rain_6h_mm  false_alerts_before_rainfall  lead_hours_first_warning_to_rupture  time_under_warning_hours\n                 baseline_das_rain             2.50               3.50             1.0                             0                             3.580833                 12.300000\nml_das_only_hist_gradient_boosting             0.35               0.45             1.0                             0                             8.589167                  9.966667\n   ml_das_only_logistic_regression             0.25               0.45             1.0                             0                             6.464167                 20.883333\n         ml_das_only_random_forest             0.25               0.45             0.5                             0                            13.464167                 32.383333\nml_das_rain_hist_gradient_boosting             0.25               0.45             0.0                             0                             6.964167                 17.516667\n   ml_das_rain_logistic_regression             0.25               0.55             0.0                             0                             9.464167                 17.900000\n         ml_das_rain_random_forest             0.25               0.55             0.0                             0                             6.964167                 17.516667\n",
+      "stderr_tail": "",
+      "ended_at": "2026-07-03T18:53:41.402244+00:00"
+    },
+    {
+      "label": "Write paper-ready tables and results brief",
+      "command": [
+        "D:\\das_research\\das-himalayan-geohazard-ai\\.venv\\Scripts\\python.exe",
+        "scripts\\make_hollin_hill_paper_tables.py"
+      ],
+      "started_at": "2026-07-03T18:53:41.403244+00:00",
+      "returncode": 0,
+      "duration_seconds": 0.44,
+      "stdout_tail": "Wrote paper tables to: reports\\tables\nWrote results brief: reports\\hollin_hill_results_brief.md\n",
+      "stderr_tail": "",
+      "ended_at": "2026-07-03T18:53:41.842709+00:00"
+    },
+    {
+      "label": "Write publication summary figures",
+      "command": [
+        "D:\\das_research\\das-himalayan-geohazard-ai\\.venv\\Scripts\\python.exe",
+        "scripts\\make_hollin_hill_publication_figures.py"
+      ],
+      "started_at": "2026-07-03T18:53:41.842709+00:00",
+      "returncode": 0,
+      "duration_seconds": 1.336,
+      "stdout_tail": "Wrote publication figures to: reports\\figures\\publication\nWrote figure index: reports\\figures\\publication\\figure_index.md\n",
+      "stderr_tail": "",
+      "ended_at": "2026-07-03T18:53:43.179349+00:00"
+    }
+  ],
+  "ended_at": "2026-07-03T18:53:43.179349+00:00",
+  "n_steps": 9,
+  "n_completed_steps": 9,
+  "n_failures": 0
+}

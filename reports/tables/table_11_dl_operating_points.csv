@@ -1,0 +1,5 @@
+feature_set,model,watch_threshold,warning_threshold,min_rain_6h_mm,false_alerts_before_rainfall,lead_hours_first_warning_to_rupture,time_under_warning_hours
+das_tensor,compact_cnn,0.25,0.35,0.50,0,7.35,6.08
+das_tensor,residual_cnn,0.45,0.55,1.00,0,9.51,9.58
+das_tensor_rain,hybrid_cnn_rain,0.15,0.75,0.00,0,9.35,13.17
+das_tensor_rain,hybrid_residual_cnn_rain,0.35,0.45,0.50,0,9.26,12.67

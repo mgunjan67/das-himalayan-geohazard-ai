@@ -1,0 +1,7 @@
+feature_set,model,watch_threshold,warning_threshold,min_rain_6h_mm,false_alerts_before_rainfall,lead_hours_first_warning_to_rupture,time_under_warning_hours
+frozen_residual_sequence,frozen_residual_gru_brienz_autoencoder,0.55,0.75,1.00,0,9.18,12.17
+frozen_residual_sequence,frozen_residual_gru_hollin_supervised,0.35,0.85,1.00,0,NA,5.42
+frozen_residual_sequence,frozen_residual_gru_random,0.25,0.45,1.00,0,9.35,18.75
+frozen_residual_sequence_rain,frozen_residual_gru_rain_brienz_autoencoder,0.15,0.55,0.00,0,9.35,19.33
+frozen_residual_sequence_rain,frozen_residual_gru_rain_hollin_supervised,0.35,0.85,0.50,0,NA,2.92
+frozen_residual_sequence_rain,frozen_residual_gru_rain_random,0.15,0.85,0.00,0,9.35,16.67

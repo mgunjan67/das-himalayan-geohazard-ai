@@ -1,0 +1,51 @@
+cff-version: 1.2.0
+message: "If you use this benchmark code or derived results, please cite the project and the underlying public datasets."
+title: "DAS Himalayan Geohazard AI: Hollin Hill Landslide DAS Early-Warning Benchmark"
+version: "0.1.0"
+date-released: "2026-07-04"
+license: MIT
+authors:
+  - name: "DAS Himalayan Geohazard AI Contributors"
+abstract: "Research code for reproducible Distributed Acoustic Sensing landslide early-warning benchmarking, using public Hollin Hill data and Brienz representation-transfer experiments."
+keywords:
+  - distributed acoustic sensing
+  - landslide
+  - early warning
+  - representation learning
+  - geohazard
+references:
+  - type: article
+    authors:
+      - family-names: Ouellet
+        given-names: S. M.
+    title: "Previously hidden landslide processes revealed using distributed acoustic sensing with nanostrain-rate sensitivity"
+    journal: "Nature Communications"
+    year: 2024
+    volume: 15
+    doi: "10.1038/s41467-024-50604-6"
+  - type: dataset
+    authors:
+      - family-names: Ouellet
+        given-names: S. M.
+    title: "Dataset for Previously hidden landslide processes revealed using distributed acoustic sensing with nanostrain-rate sensitivity"
+    year: 2024
+    doi: "10.5281/zenodo.8356348"
+  - type: dataset
+    authors:
+      - family-names: Kang
+        given-names: Jiahui
+      - family-names: Walter
+        given-names: Fabian
+      - family-names: Paitz
+        given-names: Patrick
+      - family-names: Aichele
+        given-names: Johannes
+      - family-names: Edme
+        given-names: Pascal
+      - family-names: Meier
+        given-names: Lorenz
+      - family-names: Fichtner
+        given-names: Andreas
+    title: "Distributed Acoustic Sensing Brienz"
+    year: 2024
+    doi: "10.16904/envidat.541"

@@ -1,0 +1,92 @@
+{
+  "created_at": "2026-07-04T04:30:11.212265+00:00",
+  "labels_csv": "data\\raw\\albula_rhonegletscher\\data\\output\\labels\\labels.csv",
+  "labelled_npz": "data\\raw\\albula_rhonegletscher\\data\\output\\labels\\labelled_features_15views.npz",
+  "n_manual_label_groups": 1491,
+  "views_per_label": 15,
+  "feature_shape_after_view_mean": [
+    1491,
+    14336
+  ],
+  "classes": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "class_counts": {
+    "0": 792,
+    "1": 123,
+    "2": 384,
+    "3": 192
+  },
+  "protocols": {
+    "stratified_label_cv": "5-fold stratified CV over manual label groups after view aggregation",
+    "temporal_holdout": "first 70% of manual labels by time for training, last 30% for testing"
+  },
+  "best_cv_model": "sgd_log_loss",
+  "saved_model": "models\\checkpoints\\brienz_feature_baseline\\sgd_log_loss_all_label_groups.joblib",
+  "cv_summary": [
+    {
+      "model": "extra_trees",
+      "balanced_accuracy_mean": 0.9343984127561082,
+      "balanced_accuracy_std": 0.027286681047034578,
+      "macro_f1_mean": 0.9393033745430415,
+      "macro_f1_std": 0.014807242950642004,
+      "weighted_f1_mean": 0.9605137235425193,
+      "weighted_f1_std": 0.008609434332966792,
+      "log_loss_mean": 0.15878750422267646,
+      "log_loss_std": 0.019411853092225477
+    },
+    {
+      "model": "sgd_log_loss",
+      "balanced_accuracy_mean": 0.9411057611587982,
+      "balanced_accuracy_std": 0.00654971129918543,
+      "macro_f1_mean": 0.9279286387271597,
+      "macro_f1_std": 0.011599582347149901,
+      "weighted_f1_mean": 0.9530612050986601,
+      "weighted_f1_std": 0.008269874659101272,
+      "log_loss_mean": 0.325688973069191,
+      "log_loss_std": 0.1370392876581314
+    }
+  ],
+  "temporal_holdout": [
+    {
+      "protocol": "temporal_holdout",
+      "model": "sgd_log_loss",
+      "split": "test",
+      "fold": "",
+      "n_rows": 447,
+      "accuracy": 0.9373601789709173,
+      "balanced_accuracy": 0.9148113790970934,
+      "macro_f1": 0.9040826839933322,
+      "weighted_f1": 0.9401919580003438,
+      "log_loss": 0.6156140565872192,
+      "support_c0": 196,
+      "support_c1": 42,
+      "support_c2": 198,
+      "support_c3": 11
+    },
+    {
+      "protocol": "temporal_holdout",
+      "model": "extra_trees",
+      "split": "test",
+      "fold": "",
+      "n_rows": 447,
+      "accuracy": 0.941834451901566,
+      "balanced_accuracy": 0.8370439084724799,
+      "macro_f1": 0.8767666722738412,
+      "weighted_f1": 0.9398246277392096,
+      "log_loss": 0.2196189055276503,
+      "support_c0": 196,
+      "support_c1": 42,
+      "support_c2": 198,
+      "support_c3": 11
+    }
+  ],
+  "caveats": [
+    "Class names are retained as C0-C3 until source metadata defines their physical meaning.",
+    "The 15 feature views per manual label are averaged before splitting to avoid view leakage.",
+    "This is Brienz rock-slope event classification/transfer evidence, not direct Hollin Hill warning lead-time validation."
+  ]
+}

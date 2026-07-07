@@ -1,0 +1,83 @@
+{
+  "created_at": "2026-07-04T05:51:05.895533+00:00",
+  "seeds": [
+    7,
+    42,
+    123
+  ],
+  "metric_summary": [
+    {
+      "model": "residual_cnn",
+      "initialization": "brienz_autoencoder",
+      "balanced_accuracy_mean": 0.6836784780749096,
+      "balanced_accuracy_std": 0.027369202854827218,
+      "f1_mean": 0.52467126610369,
+      "f1_std": 0.04870600010833056,
+      "roc_auc_mean": 0.816650344668187,
+      "roc_auc_std": 0.05816211652064848,
+      "average_precision_mean": 0.6619867354729597,
+      "average_precision_std": 0.04099993011071924,
+      "brier_mean": 0.13706287493308378,
+      "brier_std": 0.017933229493238986
+    },
+    {
+      "model": "residual_cnn",
+      "initialization": "scratch",
+      "balanced_accuracy_mean": 0.5349517130950083,
+      "balanced_accuracy_std": 0.05223496567268378,
+      "f1_mean": 0.26663619025089813,
+      "f1_std": 0.09616942374978388,
+      "roc_auc_mean": 0.6492748028850621,
+      "roc_auc_std": 0.050169894038708515,
+      "average_precision_mean": 0.3712397552926598,
+      "average_precision_std": 0.1186707513428395,
+      "brier_mean": 0.25943831106026966,
+      "brier_std": 0.09105104695060688
+    }
+  ],
+  "transfer_deltas_by_seed": [
+    {
+      "seed": 7,
+      "delta_average_precision": 0.3226696381099994,
+      "delta_balanced_accuracy": 0.12990642848462752,
+      "delta_f1": 0.2943113158624683,
+      "delta_roc_auc": 0.14757707676581389,
+      "delta_brier": -0.05659961700439459
+    },
+    {
+      "seed": 42,
+      "delta_average_precision": 0.3557609959242323,
+      "delta_balanced_accuracy": 0.20079989706418477,
+      "delta_f1": 0.28175617584685053,
+      "delta_roc_auc": 0.18723595891145384,
+      "delta_brier": -0.229210451245308
+    },
+    {
+      "seed": 123,
+      "delta_average_precision": 0.19381030650666808,
+      "delta_balanced_accuracy": 0.1154739693908916,
+      "delta_f1": 0.1980377358490566,
+      "delta_roc_auc": 0.16731358967210674,
+      "delta_brier": -0.0813162401318551
+    }
+  ],
+  "transfer_delta_summary": [
+    {
+      "stat": "mean",
+      "delta_average_precision": 0.29074698018029993,
+      "delta_balanced_accuracy": 0.1487267649799013,
+      "delta_f1": 0.2580350758527918,
+      "delta_roc_auc": 0.16737554178312483,
+      "delta_brier": -0.12237543612718589
+    },
+    {
+      "stat": "std",
+      "delta_average_precision": 0.08556458682000714,
+      "delta_balanced_accuracy": 0.04567036547558509,
+      "delta_f1": 0.052337066127609744,
+      "delta_roc_auc": 0.019829513655369477,
+      "delta_brier": 0.093343549354914
+    }
+  ],
+  "claim": "Across three seeds, Brienz autoencoder pretraining consistently improves the Hollin Hill residual CNN DAS-only encoder on the held-out test section."
+}

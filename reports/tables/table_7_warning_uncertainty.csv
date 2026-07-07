@@ -1,0 +1,10 @@
+analysis,analysis_group,method,n,estimate,q025,q500,q975
+label_timing_jitter,baseline_comparison,das_rain_gated,5000,3.58,2.63,3.57,4.53
+label_timing_jitter,ml_default_replay,ml_das_only_hist_gradient_boosting,0,NA,NA,NA,NA
+label_timing_jitter,ml_default_replay,ml_das_rain_logistic_regression,5000,9.46,8.51,9.46,10.42
+label_timing_jitter,selected_operating_point,baseline_das_rain,5000,3.58,2.63,3.57,4.53
+label_timing_jitter,selected_operating_point,ml_das_only_hist_gradient_boosting,5000,8.59,7.64,8.58,9.54
+label_timing_jitter,selected_operating_point,ml_das_rain_logistic_regression,5000,9.46,8.51,9.46,10.42
+threshold_grid_sensitivity,zero_false_positive_threshold_grid,baseline_das_rain,6,3.58,3.58,3.58,3.58
+threshold_grid_sensitivity,zero_false_positive_threshold_grid,ml_das_only_hist_gradient_boosting,6,6.92,6.92,6.92,8.59
+threshold_grid_sensitivity,zero_false_positive_threshold_grid,ml_das_rain_logistic_regression,51,6.96,5.46,6.96,9.46

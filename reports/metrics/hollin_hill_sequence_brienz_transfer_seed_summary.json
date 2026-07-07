@@ -1,0 +1,84 @@
+{
+  "created_at": "2026-07-04T09:51:48.443124+00:00",
+  "architecture": "residual_sequence_cnn_gru_rain",
+  "seeds": [
+    7,
+    42,
+    123
+  ],
+  "metric_summary": [
+    {
+      "architecture": "residual_sequence_cnn_gru_rain",
+      "initialization": "brienz_autoencoder",
+      "balanced_accuracy_mean": 0.7732514204508819,
+      "balanced_accuracy_std": 0.04721659704485351,
+      "f1_mean": 0.6622270917936554,
+      "f1_std": 0.09663394940857244,
+      "roc_auc_mean": 0.9234568474372563,
+      "roc_auc_std": 0.052215472396661765,
+      "average_precision_mean": 0.8196982150825548,
+      "average_precision_std": 0.10798821155273938,
+      "brier_mean": 0.12200035899877547,
+      "brier_std": 0.04605215545648194
+    },
+    {
+      "architecture": "residual_sequence_cnn_gru_rain",
+      "initialization": "scratch",
+      "balanced_accuracy_mean": 0.6333083158597886,
+      "balanced_accuracy_std": 0.035722092610562084,
+      "f1_mean": 0.44004710858046275,
+      "f1_std": 0.05265996906681557,
+      "roc_auc_mean": 0.7431092335110346,
+      "roc_auc_std": 0.02653563603401529,
+      "average_precision_mean": 0.5022576768908603,
+      "average_precision_std": 0.040277102293042065,
+      "brier_mean": 0.24175359308719632,
+      "brier_std": 0.03474263476238084
+    }
+  ],
+  "transfer_deltas_by_seed": [
+    {
+      "seed": 7,
+      "delta_average_precision": 0.2704446046884447,
+      "delta_balanced_accuracy": 0.10058571837546326,
+      "delta_f1": 0.10707480484356757,
+      "delta_roc_auc": 0.15813622401213223,
+      "delta_brier": -0.07783433794975281
+    },
+    {
+      "seed": 42,
+      "delta_average_precision": 0.2332002688208411,
+      "delta_balanced_accuracy": 0.11276045898037024,
+      "delta_f1": 0.18328173374613005,
+      "delta_roc_auc": 0.1742918378558218,
+      "delta_brier": -0.14814947545528417
+    },
+    {
+      "seed": 123,
+      "delta_average_precision": 0.44867674106579786,
+      "delta_balanced_accuracy": 0.2064831364174462,
+      "delta_f1": 0.37618341104987996,
+      "delta_roc_auc": 0.20861477991071098,
+      "delta_brier": -0.1332758888602256
+    }
+  ],
+  "transfer_delta_summary": [
+    {
+      "stat": "mean",
+      "delta_average_precision": 0.31744053819169454,
+      "delta_balanced_accuracy": 0.13994310459109324,
+      "delta_f1": 0.22217998321319254,
+      "delta_roc_auc": 0.18034761392622167,
+      "delta_brier": -0.11975323408842087
+    },
+    {
+      "stat": "std",
+      "delta_average_precision": 0.11516940065470652,
+      "delta_balanced_accuracy": 0.057945991697340396,
+      "delta_f1": 0.138707122536218,
+      "delta_roc_auc": 0.02577839151814181,
+      "delta_brier": 0.0370567306256705
+    }
+  ],
+  "claim": "Across three seeds, Brienz autoencoder initialization improves the rainfall-fused residual temporal CNN-GRU on the held-out Hollin Hill test section."
+}

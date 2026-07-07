@@ -1,0 +1,156 @@
+\begin{thebibliography}{22}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[Bao and Chen(2012)]{bao2012distributed}
+Xiaoyi Bao and Liang Chen.
+\newblock Recent progress in distributed fiber optic sensors.
+\newblock \emph{Sensors}, 12:\penalty0 8601--8639, 2012.
+\newblock \doi{10.3390/s120708601}.
+
+\bibitem[Masoudi and Newson(2016)]{masoudi2016das}
+A.~Masoudi and T.~P. Newson.
+\newblock Contributed review: distributed optical fibre dynamic strain sensing.
+\newblock \emph{Review of Scientific Instruments}, 87:\penalty0 011501, 2016.
+\newblock \doi{10.1063/1.4939482}.
+
+\bibitem[Lindsey and Martin(2021)]{lindsey2021fiber}
+N.~J. Lindsey and E.~R. Martin.
+\newblock Fiber-optic seismology.
+\newblock \emph{Annual Review of Earth and Planetary Sciences}, 49:\penalty0
+  309--336, 2021.
+\newblock \doi{10.1146/annurev-earth-072420-065213}.
+
+\bibitem[Zhan(2020)]{zhan2020das}
+Zhongwen Zhan.
+\newblock Distributed acoustic sensing turns fiber-optic cables into sensitive
+  seismic antennas.
+\newblock \emph{Seismological Research Letters}, 91:\penalty0 1--15, 2020.
+\newblock \doi{10.1785/0220190112}.
+
+\bibitem[Ouellet et~al.(2024{\natexlab{a}})]{ouellet2024nature}
+S.~M. Ouellet et~al.
+\newblock Previously hidden landslide processes revealed using distributed
+  acoustic sensing with nanostrain-rate sensitivity.
+\newblock \emph{Nature Communications}, 15:\penalty0 6239, 2024{\natexlab{a}}.
+\newblock \doi{10.1038/s41467-024-50604-6}.
+
+\bibitem[Ouellet et~al.(2024{\natexlab{b}})]{ouellet2024zenodo}
+S.~M. Ouellet et~al.
+\newblock Dataset for previously hidden landslide processes revealed using
+  distributed acoustic sensing with nanostrain-rate sensitivity,
+  2024{\natexlab{b}}.
+\newblock URL \url{https://zenodo.org/records/8356348}.
+
+\bibitem[Kang et~al.(2024)Kang, Walter, Paitz, Aichele, Edme, Meier, and
+  Fichtner]{kang2024brienz}
+Jiahui Kang, Fabian Walter, Patrick Paitz, Johannes Aichele, Pascal Edme,
+  Lorenz Meier, and Andreas Fichtner.
+\newblock Distributed acoustic sensing brienz.
+\newblock EnviDat dataset, version 1.0, 2024.
+\newblock URL \url{https://doi.org/10.16904/envidat.541}.
+
+\bibitem[Intrieri et~al.(2012)Intrieri, Gigli, Mugnai, Fanti, and
+  Casagli]{intrieri2012lews}
+E.~Intrieri, G.~Gigli, F.~Mugnai, R.~Fanti, and N.~Casagli.
+\newblock Design and implementation of a landslide early warning system.
+\newblock \emph{Engineering Geology}, 147--148:\penalty0 124--136, 2012.
+\newblock \doi{10.1016/j.enggeo.2012.07.017}.
+
+\bibitem[Piciullo et~al.(2018)Piciullo, Calvello, and Cepeda]{piciullo2018lews}
+L.~Piciullo, M.~Calvello, and J.~M. Cepeda.
+\newblock Territorial early warning systems for rainfall-induced landslides.
+\newblock \emph{Earth-Science Reviews}, 179:\penalty0 228--247, 2018.
+\newblock \doi{10.1016/j.earscirev.2018.02.013}.
+
+\bibitem[Caine(1980)]{caine1980rainfall}
+N.~Caine.
+\newblock The rainfall intensity-duration control of shallow landslides and
+  debris flows.
+\newblock \emph{Geografiska Annaler: Series A, Physical Geography},
+  62:\penalty0 23--27, 1980.
+\newblock \doi{10.2307/520449}.
+
+\bibitem[Guzzetti et~al.(2008)Guzzetti, Peruccacci, Rossi, and
+  Stark]{guzzetti2008rainfall}
+F.~Guzzetti, S.~Peruccacci, M.~Rossi, and C.~P. Stark.
+\newblock The rainfall intensity-duration control of shallow landslides and
+  debris flows: an update.
+\newblock \emph{Landslides}, 5:\penalty0 3--17, 2008.
+\newblock \doi{10.1007/s10346-007-0112-1}.
+
+\bibitem[He et~al.(2016)He, Zhang, Ren, and Sun]{he2016resnet}
+Kaiming He, Xiangyu Zhang, Shaoqing Ren, and Jian Sun.
+\newblock Deep residual learning for image recognition.
+\newblock In \emph{Proceedings of the IEEE Conference on Computer Vision and
+  Pattern Recognition}, pages 770--778, 2016.
+\newblock \doi{10.1109/CVPR.2016.90}.
+
+\bibitem[Cho et~al.(2014)]{cho2014gru}
+Kyunghyun Cho et~al.
+\newblock Learning phrase representations using rnn encoder-decoder for
+  statistical machine translation.
+\newblock In \emph{Proceedings of EMNLP}, pages 1724--1734, 2014.
+\newblock URL \url{https://arxiv.org/abs/1406.1078}.
+
+\bibitem[Pan and Yang(2010)]{pan2010transfer}
+Sinno~Jialin Pan and Qiang Yang.
+\newblock A survey on transfer learning.
+\newblock \emph{IEEE Transactions on Knowledge and Data Engineering},
+  22:\penalty0 1345--1359, 2010.
+\newblock \doi{10.1109/TKDE.2009.191}.
+
+\bibitem[Saito and Rehmsmeier(2015)]{saito2015pr}
+T.~Saito and M.~Rehmsmeier.
+\newblock The precision-recall plot is more informative than the roc plot when
+  evaluating binary classifiers on imbalanced datasets.
+\newblock \emph{PLOS ONE}, 10:\penalty0 e0118432, 2015.
+\newblock \doi{10.1371/journal.pone.0118432}.
+
+\bibitem[Brier(1950)]{brier1950probability}
+G.~W. Brier.
+\newblock Verification of forecasts expressed in terms of probability.
+\newblock \emph{Monthly Weather Review}, 78:\penalty0 1--3, 1950.
+\newblock \doi{10.1175/1520-0493(1950)078<0001:VOFEIT>2.0.CO;2}.
+
+\bibitem[Guo et~al.(2017)Guo, Pleiss, Sun, and Weinberger]{guo2017calibration}
+Chuan Guo, Geoff Pleiss, Yu~Sun, and Kilian~Q. Weinberger.
+\newblock On calibration of modern neural networks.
+\newblock In \emph{Proceedings of the 34th International Conference on Machine
+  Learning}, pages 1321--1330, 2017.
+\newblock URL \url{https://arxiv.org/abs/1706.04599}.
+
+\bibitem[Harris et~al.(2020)]{harris2020numpy}
+Charles~R. Harris et~al.
+\newblock Array programming with numpy.
+\newblock \emph{Nature}, 585:\penalty0 357--362, 2020.
+\newblock \doi{10.1038/s41586-020-2649-2}.
+
+\bibitem[Virtanen et~al.(2020)]{virtanen2020scipy}
+Pauli Virtanen et~al.
+\newblock Scipy 1.0: fundamental algorithms for scientific computing in python.
+\newblock \emph{Nature Methods}, 17:\penalty0 261--272, 2020.
+\newblock \doi{10.1038/s41592-019-0686-2}.
+
+\bibitem[Pedregosa et~al.(2011)]{pedregosa2011sklearn}
+Fabian Pedregosa et~al.
+\newblock Scikit-learn: machine learning in python.
+\newblock \emph{Journal of Machine Learning Research}, 12:\penalty0 2825--2830,
+  2011.
+
+\bibitem[Paszke et~al.(2019)]{paszke2019pytorch}
+Adam Paszke et~al.
+\newblock Pytorch: an imperative style, high-performance deep learning library.
+\newblock In \emph{Advances in Neural Information Processing Systems},
+  volume~32, 2019.
+
+\bibitem[Hoyer and Hamman(2017)]{hoyer2017xarray}
+Stephan Hoyer and Joe Hamman.
+\newblock xarray: N-d labeled arrays and datasets in python.
+\newblock \emph{Journal of Open Research Software}, 5:\penalty0 10, 2017.
+\newblock \doi{10.5334/jors.148}.
+
+\end{thebibliography}

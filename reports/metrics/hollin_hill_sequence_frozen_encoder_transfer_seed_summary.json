@@ -1,0 +1,83 @@
+{
+  "created_at": "2026-07-04T08:43:49.427395+00:00",
+  "seeds": [
+    7,
+    42,
+    123
+  ],
+  "metric_summary": [
+    {
+      "architecture": "frozen_residual_gru",
+      "initialization": "brienz_autoencoder",
+      "balanced_accuracy_mean": 0.8379873571489366,
+      "balanced_accuracy_std": 0.015140146616783326,
+      "f1_mean": 0.7599368242676589,
+      "f1_std": 0.016733122080755582,
+      "roc_auc_mean": 0.9396330942488182,
+      "roc_auc_std": 0.012296889943981551,
+      "average_precision_mean": 0.8119775343859762,
+      "average_precision_std": 0.02396205704985612,
+      "brier_mean": 0.09216911345720287,
+      "brier_std": 0.0035831826962405187
+    },
+    {
+      "architecture": "frozen_residual_gru",
+      "initialization": "random",
+      "balanced_accuracy_mean": 0.6786505523187586,
+      "balanced_accuracy_std": 0.09246764218644231,
+      "f1_mean": 0.523376153849791,
+      "f1_std": 0.1420209345392638,
+      "roc_auc_mean": 0.7730476698931471,
+      "roc_auc_std": 0.048527207618151665,
+      "average_precision_mean": 0.6799105189372137,
+      "average_precision_std": 0.06688461168118874,
+      "brier_mean": 0.16986663142840064,
+      "brier_std": 0.026985349517735596
+    }
+  ],
+  "transfer_deltas_by_seed": [
+    {
+      "seed": 7,
+      "delta_average_precision": 0.07844254290456731,
+      "delta_balanced_accuracy": 0.03793629055345349,
+      "delta_f1": 0.05518728256532668,
+      "delta_roc_auc": 0.11941845980053079,
+      "delta_brier": -0.04541711509227751
+    },
+    {
+      "seed": 42,
+      "delta_average_precision": 0.20140802667121283,
+      "delta_balanced_accuracy": 0.24040373559883332,
+      "delta_f1": 0.3482676224611709,
+      "delta_roc_auc": 0.19739560363037068,
+      "delta_brier": -0.10110010951757431
+    },
+    {
+      "seed": 123,
+      "delta_average_precision": 0.1163504767705077,
+      "delta_balanced_accuracy": 0.19967038833824668,
+      "delta_f1": 0.30622710622710625,
+      "delta_roc_auc": 0.18294220963611196,
+      "delta_brier": -0.0865753293037415
+    }
+  ],
+  "transfer_delta_summary": [
+    {
+      "stat": "mean",
+      "delta_average_precision": 0.13206701544876262,
+      "delta_balanced_accuracy": 0.15933680483017784,
+      "delta_f1": 0.2365606704178679,
+      "delta_roc_auc": 0.16658542435567114,
+      "delta_brier": -0.07769751797119778
+    },
+    {
+      "stat": "std",
+      "delta_average_precision": 0.06297130092756623,
+      "delta_balanced_accuracy": 0.10709045263118813,
+      "delta_f1": 0.1584742269807237,
+      "delta_roc_auc": 0.04148212938721587,
+      "delta_brier": 0.028883570028375816
+    }
+  ],
+  "claim": "Across three seeds, the Brienz self-supervised frozen residual DAS encoder improves the Hollin Hill DAS-only temporal GRU over a random frozen residual encoder."
+}

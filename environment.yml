@@ -1,0 +1,31 @@
+name: das-himalayan-geohazard-ai
+channels:
+  - conda-forge
+  - pytorch
+dependencies:
+  - python=3.11
+  - numpy
+  - pandas
+  - scipy
+  - matplotlib
+  - plotly
+  - h5py
+  - h5netcdf
+  - zarr
+  - xarray
+  - obspy
+  - scikit-learn
+  - pytorch
+  - torchvision
+  - torchaudio
+  - tqdm
+  - pyyaml
+  - joblib
+  - rich
+  - typer
+  - requests
+  - nbformat
+  - jupyter
+  - ipykernel
+  - pytest
+  - pip

@@ -1,0 +1,68 @@
+{
+  "best_validation_model": {
+    "feature_set": "das_rain",
+    "model": "random_forest",
+    "split": "validation",
+    "model_path": "models\\checkpoints\\hollin_hill_ml\\das_rain_random_forest.joblib",
+    "n_rows": 8718,
+    "positive_fraction": 0.241110346409727,
+    "accuracy": 1.0,
+    "balanced_accuracy": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1": 1.0,
+    "brier": 0.0235644808731648,
+    "roc_auc": 1.0,
+    "average_precision": 1.0
+  },
+  "feature_sets": {
+    "das_only": [
+      "rms",
+      "mean_abs",
+      "p95_abs",
+      "p99_abs",
+      "max_abs",
+      "channel_energy_mean",
+      "channel_energy_std",
+      "channel_energy_p95",
+      "channel_mean_spread",
+      "temporal_diff_rms"
+    ],
+    "das_rain": [
+      "rms",
+      "mean_abs",
+      "p95_abs",
+      "p99_abs",
+      "max_abs",
+      "channel_energy_mean",
+      "channel_energy_std",
+      "channel_energy_p95",
+      "channel_mean_spread",
+      "temporal_diff_rms",
+      "rainfall_mm_30min",
+      "rain_1h_mm",
+      "rain_6h_mm",
+      "rain_24h_mm"
+    ]
+  },
+  "positive_phases": [
+    "head_scarp_initiation",
+    "retrogression_and_peak_deformation",
+    "rupture_triggering"
+  ],
+  "split": {
+    "train_sections": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "validation_sections": [
+      5
+    ],
+    "test_sections": [
+      6
+    ]
+  },
+  "caveat": "Section-held-out benchmark; event timing is shared across sections, so this is not a fully independent site/event validation."
+}

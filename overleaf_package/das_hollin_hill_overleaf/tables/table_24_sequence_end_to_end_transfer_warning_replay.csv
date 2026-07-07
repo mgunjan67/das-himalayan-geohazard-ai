@@ -1,0 +1,5 @@
+feature_set,model,n_alerts,false_alerts_before_rainfall,lead_hours_first_watch_to_head_scarp_onset,lead_hours_first_warning_to_rupture,time_under_warning_hours
+das_sequence_residual,residual_sequence_cnn_gru_scratch,12,0,2.35,9.35,12.08
+das_sequence_residual_rain,residual_sequence_cnn_gru_rain_brienz_autoencoder,9,0,2.35,9.35,8.42
+das_sequence_residual_rain,residual_sequence_cnn_gru_rain_scratch,11,0,2.26,7.76,9.92
+das_sequence_residual,residual_sequence_cnn_gru_brienz_autoencoder,6,0,1.51,6.60,4.33

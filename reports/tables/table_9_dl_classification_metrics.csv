@@ -1,0 +1,5 @@
+feature_set,model,balanced_accuracy,precision,recall,f1,roc_auc,average_precision,brier,best_epoch
+das_tensor_rain,hybrid_cnn_rain,0.911,0.909,0.848,0.877,0.987,0.952,0.041,3
+das_tensor_rain,hybrid_residual_cnn_rain,0.788,0.800,0.626,0.702,0.929,0.838,0.097,5
+das_tensor,compact_cnn,0.630,0.982,0.261,0.412,0.757,0.609,0.156,2
+das_tensor,residual_cnn,0.489,0.228,0.289,0.255,0.633,0.308,0.364,8

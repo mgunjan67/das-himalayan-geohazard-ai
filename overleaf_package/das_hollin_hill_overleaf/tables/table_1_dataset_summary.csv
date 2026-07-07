@@ -1,0 +1,2 @@
+dataset,start_time,end_time,sample_interval_s,n_sections,total_channels
+Hollin Hill landslide DAS,2021-01-12T11:38:10.000000000,2021-01-15T14:39:59.000000000,1.0,6,836

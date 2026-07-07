@@ -1,0 +1,122 @@
+{
+  "matrix_rows": 1688,
+  "validation_rows": 844,
+  "test_rows": 844,
+  "model_columns": {
+    "ml_das_only_logistic_regression": [
+      "ml",
+      "das_only",
+      "logistic_regression"
+    ],
+    "ml_das_rain_logistic_regression": [
+      "ml",
+      "das_rain",
+      "logistic_regression"
+    ],
+    "ml_das_rain_hist_gradient_boosting": [
+      "ml",
+      "das_rain",
+      "hist_gradient_boosting"
+    ],
+    "dl_compact_cnn": [
+      "dl",
+      "das_tensor",
+      "compact_cnn"
+    ],
+    "dl_residual_cnn": [
+      "dl",
+      "das_tensor",
+      "residual_cnn"
+    ],
+    "dl_hybrid_cnn_rain": [
+      "dl",
+      "das_tensor_rain",
+      "hybrid_cnn_rain"
+    ],
+    "seq_cnn_gru": [
+      "sequence",
+      "das_sequence",
+      "sequence_cnn_gru"
+    ],
+    "seq_cnn_gru_rain": [
+      "sequence",
+      "das_sequence_rain",
+      "sequence_cnn_gru_rain"
+    ]
+  },
+  "ensembles": {
+    "das_only_equal_average": {
+      "columns": [
+        "ml_das_only_logistic_regression",
+        "dl_compact_cnn",
+        "dl_residual_cnn",
+        "seq_cnn_gru"
+      ],
+      "weights": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "rain_equal_average": {
+      "columns": [
+        "ml_das_rain_logistic_regression",
+        "dl_hybrid_cnn_rain",
+        "seq_cnn_gru_rain"
+      ],
+      "weights": [
+        0.3333333333333333,
+        0.3333333333333333,
+        0.3333333333333333
+      ]
+    },
+    "rain_stacked_logistic": {
+      "columns": [
+        "ml_das_rain_logistic_regression",
+        "ml_das_rain_hist_gradient_boosting",
+        "dl_hybrid_cnn_rain",
+        "seq_cnn_gru_rain"
+      ],
+      "intercept": [
+        -0.0184462043167104
+      ],
+      "coefficients": [
+        [
+          0.24691923368607735,
+          0.5713206511042459,
+          0.06996041357003491,
+          0.0995112704125984
+        ]
+      ],
+      "note": "Meta-learner fit on validation section only; test split remains held out."
+    },
+    "all_stacked_logistic": {
+      "columns": [
+        "ml_das_only_logistic_regression",
+        "ml_das_rain_logistic_regression",
+        "dl_compact_cnn",
+        "dl_residual_cnn",
+        "dl_hybrid_cnn_rain",
+        "seq_cnn_gru",
+        "seq_cnn_gru_rain"
+      ],
+      "intercept": [
+        -1.0370283895039778
+      ],
+      "coefficients": [
+        [
+          -0.16895243535593799,
+          1.7663832791830358,
+          -0.30039853281478957,
+          -0.14810527329021367,
+          -0.42063259145184134,
+          0.15668097018922272,
+          0.33773294492966566
+        ]
+      ],
+      "note": "Meta-learner fit on validation section only; test split remains held out."
+    }
+  },
+  "caveat": "Ensembles are fit or selected using the validation section and evaluated on the held-out test section. This remains a single-event benchmark."
+}

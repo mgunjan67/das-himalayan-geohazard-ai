@@ -1,0 +1,21 @@
+window_seconds: 5.0
+overlap: 0.5
+persistence_windows: 3
+landslide_threshold: 0.65
+runoff_threshold: 0.65
+icequake_threshold: 0.70
+seismic_threshold: 0.75
+cooldown_seconds: 60
+minimum_confidence: 0.55
+hysteresis: 0.10
+allow_single_window_alerts: false
+alert_severity_rules:
+  WATCH: 0.55
+  WARNING: 0.70
+  CRITICAL: 0.85
+hazards:
+  - landslide_precursor
+  - active_landslide
+  - glacier_runoff_surge
+  - icequake_cluster
+  - seismic_event

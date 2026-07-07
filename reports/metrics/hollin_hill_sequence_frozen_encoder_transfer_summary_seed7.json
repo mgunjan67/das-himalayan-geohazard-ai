@@ -1,0 +1,111 @@
+{
+  "created_at": "2026-07-04T08:41:38.242809+00:00",
+  "sequence_dataset": "data\\processed\\hollin_hill\\sequence_windows_30min.npz",
+  "base_dataset": "data\\processed\\hollin_hill\\dl_windows_300s_5min.npz",
+  "brienz_encoder": "models\\checkpoints\\hollin_hill_brienz_transfer\\residual_cnn_brienz_autoencoder_encoder.pt",
+  "hollin_supervised_checkpoint": "models\\checkpoints\\hollin_hill_dl\\residual_cnn.pt",
+  "models": [
+    "frozen_residual_gru"
+  ],
+  "initializations": [
+    "random",
+    "brienz_autoencoder"
+  ],
+  "embedding_manifest": [
+    {
+      "initialization": "random",
+      "embedding_path": "models\\checkpoints\\hollin_hill_sequence_frozen_encoder_transfer_seed7\\random_window_embeddings.npy",
+      "shape": [
+        5244,
+        64
+      ]
+    },
+    {
+      "initialization": "brienz_autoencoder",
+      "embedding_path": "models\\checkpoints\\hollin_hill_sequence_frozen_encoder_transfer_seed7\\brienz_autoencoder_window_embeddings.npy",
+      "shape": [
+        5244,
+        64
+      ]
+    }
+  ],
+  "epochs": 20,
+  "batch_size": 128,
+  "hidden_dim": 64,
+  "random_seed": 7,
+  "split": {
+    "train_sections": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "validation_sections": [
+      5
+    ],
+    "test_sections": [
+      6
+    ]
+  },
+  "n_sequences": 5064,
+  "sequence_length": 6,
+  "device": "cpu",
+  "test_metrics": [
+    {
+      "feature_set": "frozen_residual_sequence",
+      "model": "frozen_residual_gru_brienz_autoencoder",
+      "architecture": "frozen_residual_gru",
+      "initialization": "brienz_autoencoder",
+      "split": "test",
+      "model_path": "models\\checkpoints\\hollin_hill_sequence_frozen_encoder_transfer_seed7\\frozen_residual_gru_brienz_autoencoder.pt",
+      "embedding_path": "models\\checkpoints\\hollin_hill_sequence_frozen_encoder_transfer_seed7\\brienz_autoencoder_window_embeddings.npy",
+      "n_rows": 844,
+      "positive_fraction": 0.2381516587677725,
+      "sequence_length": 6,
+      "best_epoch": 16,
+      "device": "cpu",
+      "accuracy": 0.8827014218009479,
+      "balanced_accuracy": 0.8221296317788971,
+      "precision": 0.7802197802197802,
+      "recall": 0.7064676616915423,
+      "f1": 0.741514360313316,
+      "brier": 0.09361766278743744,
+      "roc_auc": 0.9484304759251951,
+      "average_precision": 0.8302134527449271
+    },
+    {
+      "feature_set": "frozen_residual_sequence",
+      "model": "frozen_residual_gru_random",
+      "architecture": "frozen_residual_gru",
+      "initialization": "random",
+      "split": "test",
+      "model_path": "models\\checkpoints\\hollin_hill_sequence_frozen_encoder_transfer_seed7\\frozen_residual_gru_random.pt",
+      "embedding_path": "models\\checkpoints\\hollin_hill_sequence_frozen_encoder_transfer_seed7\\random_window_embeddings.npy",
+      "n_rows": 844,
+      "positive_fraction": 0.2381516587677725,
+      "sequence_length": 6,
+      "best_epoch": 11,
+      "device": "cpu",
+      "accuracy": 0.8613744075829384,
+      "balanced_accuracy": 0.7841933412254436,
+      "precision": 0.7441860465116279,
+      "recall": 0.6368159203980099,
+      "f1": 0.6863270777479893,
+      "brier": 0.13903477787971497,
+      "roc_auc": 0.8290120161246645,
+      "average_precision": 0.7517709098403598
+    }
+  ],
+  "comparisons": [
+    {
+      "architecture": "frozen_residual_gru",
+      "reference": "random",
+      "candidate": "brienz_autoencoder",
+      "delta_average_precision": 0.07844254290456731,
+      "delta_balanced_accuracy": 0.03793629055345349,
+      "delta_f1": 0.05518728256532668,
+      "delta_brier": -0.04541711509227753
+    }
+  ],
+  "claim_boundary": "This is a frozen encoder transfer ablation. Brienz autoencoder weights are not updated on Hollin tensors; only the temporal GRU/head is trained with Hollin labels."
+}

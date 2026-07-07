@@ -1,0 +1,5 @@
+feature_set,model,balanced_accuracy,precision,recall,f1,roc_auc,average_precision,brier
+ensemble,rain_stacked_logistic,1.000,1.000,1.000,1.000,1.000,1.000,0.000
+ensemble,all_stacked_logistic,1.000,1.000,1.000,1.000,1.000,1.000,0.002
+ensemble,rain_equal_average,0.986,0.957,0.985,0.971,0.998,0.994,0.016
+ensemble,das_only_equal_average,0.625,0.962,0.254,0.402,0.683,0.521,0.161

@@ -1,0 +1,7 @@
+feature_set,model,n_alerts,false_alerts_before_rainfall,lead_hours_first_watch_to_head_scarp_onset,lead_hours_first_warning_to_rupture,time_under_warning_hours
+das_rain,logistic_regression,14,0,2.46,9.46,17.90
+das_rain,hist_gradient_boosting,13,0,NA,6.96,17.52
+das_rain,random_forest,15,0,NA,6.96,17.52
+das_only,logistic_regression,23,0,6.46,NA,13.67
+das_only,random_forest,23,0,6.46,NA,0.00
+das_only,hist_gradient_boosting,11,0,1.59,NA,8.48
