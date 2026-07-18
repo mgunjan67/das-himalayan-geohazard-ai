@@ -1,0 +1,22 @@
+episode_id,severity,start,end,duration_hours,n_steps,level,run_onset,declaration_time,persistence_steps,declaration_delay_seconds,operational_state_begins_at_declaration,operating_point,estimand_label
+0,watch,2021-01-12 13:06:09,2021-01-12 13:06:39,0.016666666666666666,2,watch_or_higher,2021-01-12 13:04:09,2021-01-12 13:06:09,5,120.0,True,pre_rain_q99_q995_persistence5,single_record_alert_burden
+1,watch,2021-01-12 16:01:39,2021-01-12 16:01:39,0.008333333333333333,1,watch_or_higher,2021-01-12 15:59:39,2021-01-12 16:01:39,5,120.0,True,pre_rain_q99_q995_persistence5,single_record_alert_burden
+2,watch,2021-01-14 03:40:09,2021-01-14 15:33:09,11.891666666666667,1427,watch_or_higher,2021-01-14 03:38:09,2021-01-14 03:40:09,5,120.0,True,pre_rain_q99_q995_persistence5,single_record_alert_burden
+3,watch,2021-01-14 15:37:39,2021-01-14 16:20:09,0.7166666666666667,86,watch_or_higher,2021-01-14 15:35:39,2021-01-14 15:37:39,5,120.0,True,pre_rain_q99_q995_persistence5,single_record_alert_burden
+4,watch,2021-01-14 16:24:39,2021-01-14 17:06:09,0.7,84,watch_or_higher,2021-01-14 16:22:39,2021-01-14 16:24:39,5,120.0,True,pre_rain_q99_q995_persistence5,single_record_alert_burden
+5,watch,2021-01-14 17:10:39,2021-01-14 17:53:09,0.7166666666666667,86,watch_or_higher,2021-01-14 17:08:39,2021-01-14 17:10:39,5,120.0,True,pre_rain_q99_q995_persistence5,single_record_alert_burden
+6,watch,2021-01-14 17:57:39,2021-01-14 19:46:09,1.8166666666666667,218,watch_or_higher,2021-01-14 17:55:39,2021-01-14 17:57:39,5,120.0,True,pre_rain_q99_q995_persistence5,single_record_alert_burden
+7,watch,2021-01-14 19:49:09,2021-01-14 19:49:09,0.008333333333333333,1,watch_or_higher,2021-01-14 19:47:09,2021-01-14 19:49:09,5,120.0,True,pre_rain_q99_q995_persistence5,single_record_alert_burden
+8,watch,2021-01-14 19:52:09,2021-01-14 19:57:39,0.1,12,watch_or_higher,2021-01-14 19:50:09,2021-01-14 19:52:09,5,120.0,True,pre_rain_q99_q995_persistence5,single_record_alert_burden
+9,watch,2021-01-14 20:01:09,2021-01-14 20:06:09,0.09166666666666666,11,watch_or_higher,2021-01-14 19:59:09,2021-01-14 20:01:09,5,120.0,True,pre_rain_q99_q995_persistence5,single_record_alert_burden
+10,watch,2021-01-15 09:43:39,2021-01-15 09:43:39,0.008333333333333333,1,watch_or_higher,2021-01-15 09:41:39,2021-01-15 09:43:39,5,120.0,True,pre_rain_q99_q995_persistence5,single_record_alert_burden
+11,watch,2021-01-15 13:52:09,2021-01-15 13:52:09,0.008333333333333333,1,watch_or_higher,2021-01-15 13:50:09,2021-01-15 13:52:09,5,120.0,True,pre_rain_q99_q995_persistence5,single_record_alert_burden
+0,high_alert,2021-01-12 13:06:09,2021-01-12 13:06:39,0.016666666666666666,2,high_alert,2021-01-12 13:04:09,2021-01-12 13:06:09,5,120.0,True,pre_rain_q99_q995_persistence5,single_record_alert_burden
+1,high_alert,2021-01-12 16:01:39,2021-01-12 16:01:39,0.008333333333333333,1,high_alert,2021-01-12 15:59:39,2021-01-12 16:01:39,5,120.0,True,pre_rain_q99_q995_persistence5,single_record_alert_burden
+2,high_alert,2021-01-14 03:41:39,2021-01-14 15:33:09,11.866666666666667,1424,high_alert,2021-01-14 03:39:39,2021-01-14 03:41:39,5,120.0,True,pre_rain_q99_q995_persistence5,single_record_alert_burden
+3,high_alert,2021-01-14 15:37:39,2021-01-14 16:20:09,0.7166666666666667,86,high_alert,2021-01-14 15:35:39,2021-01-14 15:37:39,5,120.0,True,pre_rain_q99_q995_persistence5,single_record_alert_burden
+4,high_alert,2021-01-14 16:24:39,2021-01-14 17:06:09,0.7,84,high_alert,2021-01-14 16:22:39,2021-01-14 16:24:39,5,120.0,True,pre_rain_q99_q995_persistence5,single_record_alert_burden
+5,high_alert,2021-01-14 17:10:39,2021-01-14 17:53:09,0.7166666666666667,86,high_alert,2021-01-14 17:08:39,2021-01-14 17:10:39,5,120.0,True,pre_rain_q99_q995_persistence5,single_record_alert_burden
+6,high_alert,2021-01-14 17:57:39,2021-01-14 19:23:09,1.4333333333333333,172,high_alert,2021-01-14 17:55:39,2021-01-14 17:57:39,5,120.0,True,pre_rain_q99_q995_persistence5,single_record_alert_burden
+7,high_alert,2021-01-14 19:26:39,2021-01-14 19:38:39,0.20833333333333334,25,high_alert,2021-01-14 19:24:39,2021-01-14 19:26:39,5,120.0,True,pre_rain_q99_q995_persistence5,single_record_alert_burden
+8,high_alert,2021-01-15 13:52:09,2021-01-15 13:52:09,0.008333333333333333,1,high_alert,2021-01-15 13:50:09,2021-01-15 13:52:09,5,120.0,True,pre_rain_q99_q995_persistence5,single_record_alert_burden

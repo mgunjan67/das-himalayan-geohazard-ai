@@ -1,0 +1,45 @@
+{
+  "time_standard": "UTC represented as timezone-naive pandas timestamps",
+  "classification_window_seconds": 25.6,
+  "released_output_stride_seconds": 20.48,
+  "qualifying_output_rule": "argmax class equals C2 and P(C2) >= 0.75",
+  "episode_start": "start time of first qualifying classification window",
+  "episode_first_decision_time": "episode start plus 25.6 s; the classifier output is unavailable before the complete first window has been observed",
+  "episode_end": "end of final qualifying 25.6 s classification window",
+  "episode_merge_rule": "Merge consecutive qualifying output timestamps only when their start-time gap is strictly less than 60 s; this is start-to-start separation, not silent time between window supports; a larger or equal gap starts a new episode.",
+  "radar_eligibility_rule": "A DAS episode is eligible when its support interval intersects the radar interval expanded by +/-60 s. Therefore a long episode can be eligible through any support overlap; duration and alternative merge/tolerance settings are reported as sensitivities.",
+  "boundary_distance_formula": "d=radar_start-DAS_end if DAS_end<radar_start; d=DAS_start-radar_end if DAS_start>radar_end; otherwise d=0",
+  "assignment_rule": "Maximum-cardinality one-to-one assignment; among maximum-cardinality solutions minimize total boundary distance, then total absolute support-start offset. Rows are sorted by start/end time and exact residual ties follow chronological event and episode indices.",
+  "support_start_offset": "DAS first-window start minus radar interval start; negative values mean the DAS support begins first and this quantity is not detection latency.",
+  "first_window_completion_offset": "DAS first-window end minus radar interval start, equal to support-start offset plus 25.6 s. It assumes zero acquisition, processing, and telemetry delay and is not measured operational latency or warning lead time.",
+  "five_minute_aggregation": "Used only to draw the probability overview in Figure 5; episode construction and matching use the 20.48 s released output grid.",
+  "june15_adjustment_primary": false,
+  "partial_catalog_interpretation": true,
+  "primary_result_interpretation": "maximum-cardinality agreement conditional on the selected episode definition and +/-60 s tolerance",
+  "sensitivity_surface": {
+    "probability_thresholds": [
+      0.5,
+      0.75,
+      0.9
+    ],
+    "start_gap_seconds": [
+      30,
+      60,
+      120
+    ],
+    "match_tolerance_seconds": [
+      30,
+      60,
+      120
+    ],
+    "matching_modes": [
+      "one_to_one",
+      "many_to_one"
+    ],
+    "june15_policies": [
+      "strict_no_adjustment",
+      "day_level_15_june_sensitivity"
+    ],
+    "total_settings": 108
+  }
+}

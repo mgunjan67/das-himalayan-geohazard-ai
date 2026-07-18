@@ -220,6 +220,49 @@ def saa_relative_movement_between(
     return pd.concat(frames, ignore_index=True)
 
 
+def saa_sensor_velocity_between(
+    start_time: str | pd.Timestamp,
+    end_time: str | pd.Timestamp,
+    raw_dir: str | Path = "data/raw/hollin_hill",
+) -> pd.DataFrame:
+    """Compute vector velocity per fixed, complete ShapeArray sensor before aggregation."""
+
+    start = pd.Timestamp(start_time)
+    end = pd.Timestamp(end_time)
+    frames: list[pd.DataFrame] = []
+    for lobe in ("eastern", "western"):
+        df = load_saa_lobe(lobe, raw_dir=raw_dir)
+        df = df[(df["TIMESTAMP"] >= start) & (df["TIMESTAMP"] <= end)].copy()
+        timestamps = pd.to_datetime(df["TIMESTAMP"])
+        seconds = timestamps.diff().dt.total_seconds().to_numpy(float)
+        sensor_ids = sorted({col.rsplit("_", 1)[-1] for col in df.columns if col.startswith("Sensor_X_")})
+        for sensor_id in sensor_ids:
+            cols = [f"Sensor_X_{sensor_id}", f"Sensor_Y_{sensor_id}", f"Sensor_Z_{sensor_id}"]
+            xyz = df[cols].apply(pd.to_numeric, errors="coerce")
+            if xyz.isna().any().any():
+                continue
+            delta = xyz.diff().to_numpy(float)
+            velocity = delta / seconds[:, None]
+            speed = np.sqrt(np.square(velocity).sum(axis=1))
+            frames.append(
+                pd.DataFrame(
+                    {
+                        "timestamp": timestamps,
+                        "lobe": lobe,
+                        "sensor_id": str(sensor_id),
+                        "velocity_x_m_per_s": velocity[:, 0],
+                        "velocity_y_m_per_s": velocity[:, 1],
+                        "velocity_z_m_per_s": velocity[:, 2],
+                        "speed_m_per_s": speed,
+                        "fixed_complete_sensor_set": True,
+                    }
+                )
+            )
+    if not frames:
+        raise ValueError("No complete ShapeArray sensors are available in the requested interval.")
+    return pd.concat(frames, ignore_index=True).sort_values(["timestamp", "lobe", "sensor_id"])
+
+
 def write_metadata(
     output: str | Path,
     raw_dir: str | Path = "data/raw/hollin_hill",

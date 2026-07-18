@@ -1,0 +1,57 @@
+{
+  "status": "illustrative_derived_benchmark_constructed_within_this_project",
+  "public_precedent": "none; not attributed to the Hollin Hill field-study authors",
+  "sequence_endpoint_semantics": "phase and binary target are assigned from the final timestamp of each trailing 30 min sequence",
+  "sequence_length": 6,
+  "constituent_frame_duration_minutes": 5,
+  "sequence_stride_minutes": 5,
+  "positive_phases": [
+    "head_scarp_initiation",
+    "rupture_triggering",
+    "retrogression_and_peak_deformation"
+  ],
+  "input_feature_families": {
+    "das_per_frame": [
+      "rms",
+      "mean_abs",
+      "p95_abs",
+      "p99_abs",
+      "max_abs",
+      "channel_energy_mean",
+      "channel_energy_std",
+      "channel_energy_p95",
+      "channel_mean_spread",
+      "temporal_diff_rms"
+    ],
+    "global_rain_at_endpoint": [
+      "rainfall_mm_30min",
+      "rain_1h_mm",
+      "rain_6h_mm",
+      "rain_24h_mm"
+    ]
+  },
+  "split": {
+    "fit_sections": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "validation_section": 5,
+    "evaluation_section": 6,
+    "section_5_role": "validation and epoch/model selection"
+  },
+  "actual_model": {
+    "name": "TemporalAttentionCNNGRU",
+    "source": "scripts/train_hollin_hill_sequence_model.py",
+    "frame_embedding_dimension": 48,
+    "epochs": 6,
+    "batch_size": 32,
+    "optimizer": "AdamW",
+    "weight_decay": 0.0001,
+    "random_seed": 42,
+    "classification_threshold": 0.5,
+    "selection": "best validation average precision on section 5"
+  },
+  "estimand": "same-event cross-section phase reconstruction; not future-event warning performance"
+}

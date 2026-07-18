@@ -1,0 +1,13 @@
+lobe,mad_multiplier,threshold_m_per_s,onset_interval_start,onset_time_first_exceedance,confirmation_time,detected,consecutive_samples,calibration_start,calibration_end_exclusive,uses_post_rain_for_threshold,aggregation,analysis,excluded_sensor,selected_earliest_lobe
+eastern,2,5.0873197275967384e-05,2021-01-14 11:00:00,2021-01-14 12:00:00,2021-01-14 13:00:00,True,2,2021-01-12 11:38:10,2021-01-13 12:00:00,False,p90_of_fixed_sensor_vector_speeds,primary,,True
+eastern,3,5.904316138058527e-05,2021-01-14 11:00:00,2021-01-14 12:00:00,2021-01-14 13:00:00,True,2,2021-01-12 11:38:10,2021-01-13 12:00:00,False,p90_of_fixed_sensor_vector_speeds,primary,,True
+eastern,4,6.721312548520316e-05,,,,False,2,2021-01-12 11:38:10,2021-01-13 12:00:00,False,p90_of_fixed_sensor_vector_speeds,primary,,False
+eastern,3,6.0487466351813996e-05,2021-01-14 11:00:00,2021-01-14 12:00:00,2021-01-14 13:00:00,True,2,2021-01-12 11:38:10,2021-01-13 12:00:00,False,p90_of_fixed_sensor_vector_speeds,leave_one_sensor_out,001,False
+eastern,3,6.0487466351813996e-05,2021-01-14 11:00:00,2021-01-14 12:00:00,2021-01-14 13:00:00,True,2,2021-01-12 11:38:10,2021-01-13 12:00:00,False,p90_of_fixed_sensor_vector_speeds,leave_one_sensor_out,002,False
+eastern,3,6.0487466351813996e-05,2021-01-14 11:00:00,2021-01-14 12:00:00,2021-01-14 13:00:00,True,2,2021-01-12 11:38:10,2021-01-13 12:00:00,False,p90_of_fixed_sensor_vector_speeds,leave_one_sensor_out,003,False
+eastern,3,6.0487466351813996e-05,2021-01-14 11:00:00,2021-01-14 12:00:00,2021-01-14 13:00:00,True,2,2021-01-12 11:38:10,2021-01-13 12:00:00,False,p90_of_fixed_sensor_vector_speeds,leave_one_sensor_out,004,False
+eastern,3,5.5030524286411384e-05,2021-01-14 11:00:00,2021-01-14 12:00:00,2021-01-14 13:00:00,True,2,2021-01-12 11:38:10,2021-01-13 12:00:00,False,p90_of_fixed_sensor_vector_speeds,leave_one_sensor_out,005,False
+eastern,3,5.762810261237626e-05,2021-01-14 11:00:00,2021-01-14 12:00:00,2021-01-14 13:00:00,True,2,2021-01-12 11:38:10,2021-01-13 12:00:00,False,p90_of_fixed_sensor_vector_speeds,leave_one_sensor_out,006,False
+eastern,3,5.266873858557837e-05,2021-01-14 11:00:00,2021-01-14 12:00:00,2021-01-14 13:00:00,True,2,2021-01-12 11:38:10,2021-01-13 12:00:00,False,p90_of_fixed_sensor_vector_speeds,leave_one_sensor_out,007,False
+eastern,3,4.699200779586919e-05,2021-01-14 11:00:00,2021-01-14 12:00:00,2021-01-14 13:00:00,True,2,2021-01-12 11:38:10,2021-01-13 12:00:00,False,p90_of_fixed_sensor_vector_speeds,leave_one_sensor_out,008,False
+eastern,3,4.98077933399976e-05,2021-01-14 11:00:00,2021-01-14 12:00:00,2021-01-14 13:00:00,True,2,2021-01-12 11:38:10,2021-01-13 12:00:00,False,p90_of_fixed_sensor_vector_speeds,leave_one_sensor_out,009,False

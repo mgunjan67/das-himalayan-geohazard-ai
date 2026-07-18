@@ -24,6 +24,8 @@ reports/*.jsonl
 output/release/*.zip
 !output/release/supplementary_software_archive_s1.zip
 overleaf_package/*.zip
+release_candidates/
+submission/
 !data/raw/.gitkeep
 !data/interim/.gitkeep
 !data/processed/.gitkeep
