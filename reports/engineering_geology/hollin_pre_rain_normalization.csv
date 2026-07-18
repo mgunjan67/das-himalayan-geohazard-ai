@@ -1,0 +1,13 @@
+section,component,transform,center,scale,calibration_start,calibration_end_exclusive,calibration_role,maximum_calibration_input_time,calibration_rows,uses_post_rain_data,units
+1,rms,log10_then_median_MAD,-9.26601632176703,0.21637092617674,2021-01-12 11:38:10,2021-01-13 06:00:00,normalization_fit,2021-01-13 05:59:39,2202,False,dimensionless_robust_z
+1,p95_abs,log10_then_median_MAD,-9.00995831139764,0.23891906289890635,2021-01-12 11:38:10,2021-01-13 06:00:00,normalization_fit,2021-01-13 05:59:39,2202,False,dimensionless_robust_z
+2,rms,log10_then_median_MAD,-9.305769010790092,0.20687309594030745,2021-01-12 11:38:10,2021-01-13 06:00:00,normalization_fit,2021-01-13 05:59:39,2202,False,dimensionless_robust_z
+2,p95_abs,log10_then_median_MAD,-9.054295386465178,0.20187914974208157,2021-01-12 11:38:10,2021-01-13 06:00:00,normalization_fit,2021-01-13 05:59:39,2202,False,dimensionless_robust_z
+3,rms,log10_then_median_MAD,-9.433980382078273,0.16631005902435878,2021-01-12 11:38:10,2021-01-13 06:00:00,normalization_fit,2021-01-13 05:59:39,2202,False,dimensionless_robust_z
+3,p95_abs,log10_then_median_MAD,-9.17821397292793,0.15793374833085533,2021-01-12 11:38:10,2021-01-13 06:00:00,normalization_fit,2021-01-13 05:59:39,2202,False,dimensionless_robust_z
+4,rms,log10_then_median_MAD,-9.31303547755515,0.16753873498391195,2021-01-12 11:38:10,2021-01-13 06:00:00,normalization_fit,2021-01-13 05:59:39,2202,False,dimensionless_robust_z
+4,p95_abs,log10_then_median_MAD,-9.073396459150018,0.1608224638912647,2021-01-12 11:38:10,2021-01-13 06:00:00,normalization_fit,2021-01-13 05:59:39,2202,False,dimensionless_robust_z
+5,rms,log10_then_median_MAD,-9.352703167300302,0.20042454675057972,2021-01-12 11:38:10,2021-01-13 06:00:00,normalization_fit,2021-01-13 05:59:39,2202,False,dimensionless_robust_z
+5,p95_abs,log10_then_median_MAD,-9.110879939196298,0.1765645366063072,2021-01-12 11:38:10,2021-01-13 06:00:00,normalization_fit,2021-01-13 05:59:39,2202,False,dimensionless_robust_z
+6,rms,log10_then_median_MAD,-9.312712206326726,0.1768325894348774,2021-01-12 11:38:10,2021-01-13 06:00:00,normalization_fit,2021-01-13 05:59:39,2202,False,dimensionless_robust_z
+6,p95_abs,log10_then_median_MAD,-9.08691319463908,0.14165772003925742,2021-01-12 11:38:10,2021-01-13 06:00:00,normalization_fit,2021-01-13 05:59:39,2202,False,dimensionless_robust_z

@@ -315,6 +315,25 @@ The repository follows a standard research layout: configs, raw/interim/processe
 data folders, reusable Python modules in `src/das_geohazard`, notebooks, CLI
 scripts, docs, model checkpoints, reports, and tests.
 
+## Engineering Geology Revision
+
+The chronology-confounding audit is isolated from the original benchmark outputs
+and configured by `configs/engineering_geology_revision.yaml`.
+
+```bash
+python scripts/audit_hollin_hill_leakage.py --config configs/engineering_geology_revision.yaml
+python scripts/run_hollin_hill_causal_replay.py --config configs/engineering_geology_revision.yaml
+python scripts/evaluate_brienz_events.py --config configs/engineering_geology_revision.yaml
+python scripts/generate_engineering_geology_submission.py --config configs/engineering_geology_revision.yaml
+```
+
+The physical-grid ablation is regenerated separately with
+`scripts/run_hollin_physical_ablation.py`. Redesigned records and figures are
+written under `reports/engineering_geology/`; the submission candidate is under
+`submission/engineering_geology_chronology_audit_rc1/`. Hollin Hill outputs are
+single-event retrospective diagnostics and must not be reported as operational
+false-alarm rates or future-event validation.
+
 ## Reproducibility Notes
 
 - Python 3.11+ is required.

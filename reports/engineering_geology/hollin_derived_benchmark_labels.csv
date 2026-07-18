@@ -1,0 +1,7 @@
+phase,target,interval_start,interval_end,unique_endpoints,section_rows,label_scope
+background,0,2021-01-12 12:09:09,2021-01-13 11:59:09,287,1722,global_same_label_for_all_sections_at_endpoint
+rainfall_loading,0,2021-01-13 12:04:09,2021-01-13 19:59:09,96,576,global_same_label_for_all_sections_at_endpoint
+head_scarp_initiation,1,2021-01-13 20:04:09,2021-01-14 02:57:39,57,342,global_same_label_for_all_sections_at_endpoint
+rupture_triggering,1,2021-01-14 03:02:39,2021-01-14 11:57:39,108,648,global_same_label_for_all_sections_at_endpoint
+retrogression_and_peak_deformation,1,2021-01-14 12:02:39,2021-01-14 14:57:39,36,216,global_same_label_for_all_sections_at_endpoint
+post_peak_stabilization,0,2021-01-14 15:02:39,2021-01-15 14:38:39,260,1560,global_same_label_for_all_sections_at_endpoint

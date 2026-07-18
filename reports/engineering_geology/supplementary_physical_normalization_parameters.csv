@@ -1,0 +1,15 @@
+normalization,section,center,scale,pre_rain_records,uses_post_rain_data,representation,source_units
+pooled,all,-1.4926321290076316e-10,3.033487072645613e-10,1752,False,physical_60x38,s^-1
+section_specific,1,-1.4462682440541386e-10,3.027629535967691e-10,292,False,physical_60x38,s^-1
+section_specific,2,-1.4986747953749102e-10,3.086737809798734e-10,292,False,physical_60x38,s^-1
+section_specific,3,-1.2365150570126104e-10,2.535979204409955e-10,292,False,physical_60x38,s^-1
+section_specific,4,-1.6271037295290114e-10,3.2337196809173463e-10,292,False,physical_60x38,s^-1
+section_specific,5,-1.527607762508154e-10,3.081512545133336e-10,292,False,physical_60x38,s^-1
+section_specific,6,-1.6740542285731408e-10,3.2542193939555375e-10,292,False,physical_60x38,s^-1
+pooled,all,-0.139892578125,0.316989004611969,1752,False,nearest_square_96x96,10^-9 s^-1
+section_specific,1,-0.13720703125,0.31454575061798096,292,False,nearest_square_96x96,10^-9 s^-1
+section_specific,2,-0.142578125,0.32748591899871826,292,False,nearest_square_96x96,10^-9 s^-1
+section_specific,3,-0.1148681640625,0.26658567786216736,292,False,nearest_square_96x96,10^-9 s^-1
+section_specific,4,-0.1527099609375,0.33897823095321655,292,False,nearest_square_96x96,10^-9 s^-1
+section_specific,5,-0.143310546875,0.32486167550086975,292,False,nearest_square_96x96,10^-9 s^-1
+section_specific,6,-0.1551513671875,0.3353586196899414,292,False,nearest_square_96x96,10^-9 s^-1

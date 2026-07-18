@@ -1,0 +1,57 @@
+{
+  "created_at": "2026-07-18T03:36:52.350281+00:00",
+  "config": "configs\\engineering_geology_revision.yaml",
+  "counts": {
+    "dataset": "Hollin Hill",
+    "events": 1,
+    "storms": 1,
+    "monitored_hours": 75.03027777777778,
+    "cable_sections": 6,
+    "section_rows": 5064,
+    "unique_sequence_endpoints": 844,
+    "train_test_timestamp_overlap": 844,
+    "test_unique_timestamps": 844,
+    "overlapping_frames_per_sequence": 5,
+    "frames_per_sequence": 6,
+    "successive_sequence_overlap_fraction": 0.8333333333333334,
+    "interpretation": "six section-indexed observations share each timestamp, target, and global covariates; DAS features differ by section"
+  },
+  "timestamp_oracle_average_precision": 1.0,
+  "timestamp_oracle_balanced_accuracy": 1.0,
+  "blocked_folds": 13,
+  "blocked_folds_with_two_test_classes": 2,
+  "purge_sensitivity": [
+    {
+      "purge_minutes": 30.0,
+      "blocks": 13,
+      "train_blocks_with_both_classes": 13,
+      "test_blocks_with_both_classes": 2,
+      "removes_full_24h_rainfall_support_overlap": false
+    },
+    {
+      "purge_minutes": 360.0,
+      "blocks": 13,
+      "train_blocks_with_both_classes": 13,
+      "test_blocks_with_both_classes": 2,
+      "removes_full_24h_rainfall_support_overlap": false
+    },
+    {
+      "purge_minutes": 1440.0,
+      "blocks": 13,
+      "train_blocks_with_both_classes": 7,
+      "test_blocks_with_both_classes": 2,
+      "removes_full_24h_rainfall_support_overlap": true
+    }
+  ],
+  "claim_boundary": "All Hollin metrics are conditional descriptions of one event. The section split estimates same-time sensor-section phase reconstruction, not future-event performance.",
+  "outputs": {
+    "counts": "reports\\engineering_geology\\table_1_hollin_independence_counts.csv",
+    "metrics": "reports\\engineering_geology\\table_2_hollin_leakage_ladder.csv",
+    "predictions": "reports\\engineering_geology\\hollin_leakage_predictions.csv",
+    "block_support": "reports\\engineering_geology\\hollin_block_support.csv",
+    "label_definition": "reports\\engineering_geology\\hollin_derived_benchmark_labels.csv",
+    "benchmark_specification": "reports\\engineering_geology\\hollin_derived_benchmark_specification.json",
+    "actual_model_metrics": "reports\\engineering_geology\\hollin_actual_sequence_model_metrics.csv",
+    "figure": "reports\\engineering_geology\\figure_2_leakage_ladder.png"
+  }
+}

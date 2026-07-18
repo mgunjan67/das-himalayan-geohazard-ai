@@ -1,0 +1,2 @@
+dataset,events,storms,monitored_hours,cable_sections,section_rows,unique_sequence_endpoints,train_test_timestamp_overlap,test_unique_timestamps,overlapping_frames_per_sequence,frames_per_sequence,successive_sequence_overlap_fraction,interpretation
+Hollin Hill,1,1,75.03027777777778,6,5064,844,844,844,5,6,0.8333333333333334,"six section-indexed observations share each timestamp, target, and global covariates; DAS features differ by section"

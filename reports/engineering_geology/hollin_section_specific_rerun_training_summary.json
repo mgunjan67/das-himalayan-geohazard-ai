@@ -1,0 +1,51 @@
+{
+  "sequence_dataset": "data\\processed\\hollin_hill\\sequence_windows_30min.npz",
+  "base_dataset": "data\\processed\\hollin_hill\\dl_windows_300s_5min.npz",
+  "models": [
+    "sequence_cnn_gru",
+    "sequence_cnn_gru_rain"
+  ],
+  "available_models": [
+    "sequence_cnn_gru",
+    "sequence_cnn_gru_rain"
+  ],
+  "best_validation_model": {
+    "feature_set": "das_sequence_rain",
+    "model": "sequence_cnn_gru_rain",
+    "split": "validation",
+    "model_path": "models\\checkpoints\\engineering_geology_normalization_baseline\\sequence_cnn_gru_rain.pt",
+    "n_rows": 844,
+    "positive_fraction": 0.2381516587677725,
+    "sequence_length": 6,
+    "best_epoch": 5,
+    "device": "cuda",
+    "accuracy": 0.9300947867298578,
+    "balanced_accuracy": 0.9541213063763608,
+    "precision": 0.7730769230769231,
+    "recall": 1.0,
+    "f1": 0.8720173535791758,
+    "brier": 0.05692661553621292,
+    "roc_auc": 0.986691735722631,
+    "average_precision": 0.9574416072496955
+  },
+  "split": {
+    "train_sections": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "validation_sections": [
+      5
+    ],
+    "test_sections": [
+      6
+    ]
+  },
+  "epochs": 6,
+  "batch_size": 32,
+  "embedding_dim": 48,
+  "hidden_dim": 56,
+  "device": "cuda",
+  "caveat": "Real-data section-held-out temporal benchmark. It tests temporal sequence learning, but still is not independent event/site validation."
+}

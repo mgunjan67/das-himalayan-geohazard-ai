@@ -1,0 +1,238 @@
+revision:
+  name: engineering_geology_chronology_audit
+  output_root: reports/engineering_geology
+  processed_root: data/processed/engineering_geology
+
+paper:
+  title: "From Sensor-Wise Accuracy to Episode-Wise Evidence: Auditing DAS Slope Monitoring at Hollin Hill and Brienz"
+  target_journal: Natural Hazards and Earth System Sciences
+  article_type: Research article
+  primary_estimand: finite_record_evaluation_framework
+
+hollin_hill:
+  feature_csv: data/processed/hollin_hill/window_features_60s.csv
+  sequence_metadata_csv: data/processed/hollin_hill/sequence_windows_30min_metadata.csv
+  raw_dir: data/raw/hollin_hill
+  rainfall_start: "2021-01-13T12:00:00"
+  calibration_start: "2021-01-12T11:38:10"
+  calibration_end: "2021-01-13T12:00:00"
+  pre_rain_segments:
+    normalization_fit_start: "2021-01-12T11:38:10"
+    normalization_fit_end: "2021-01-13T06:00:00"
+    threshold_calibration_start: "2021-01-13T06:00:00"
+    threshold_calibration_end: "2021-01-13T10:00:00"
+    background_holdout_start: "2021-01-13T10:00:00"
+    background_holdout_end: "2021-01-13T12:00:00"
+  record_end: "2021-01-15T14:39:59"
+  window_seconds: 60
+  stride_seconds: 30
+  minimum_valid_fraction: 0.5
+  score_components:
+    - rms
+    - p95_abs
+  slope_aggregation: top_two_mean
+  fixed_operating_point:
+    interpretation: illustrative_fixed_pair_not_stable_tail_estimate
+    watch_quantile: 0.99
+    high_alert_quantile: 0.995
+    persistence_steps: 5
+  pareto_quantiles:
+    - 0.95
+    - 0.975
+    - 0.99
+    - 0.995
+    - 0.999
+  pareto_persistence_steps:
+    - 1
+    - 2
+    - 5
+    - 10
+    - 20
+  horizon_hours:
+    - 1
+    - 3
+    - 6
+    - 12
+  blocked_time:
+    block_hours: 6
+    purge_minutes: 30
+    purge_sensitivity_minutes:
+      - 30
+      - 360
+      - 1440
+  clock_probes:
+    spline_knots: 6
+    spline_degree: 3
+    tree_max_depth: 4
+    tree_min_samples_leaf: 30
+  label_intervals:
+    source_notebook:
+      repository: smouellet/hhdas
+      commit: 2b6179395531a3f07964cbb2c535e5e2d53bff50
+      path: 02_LF-DAS_analysis.ipynb
+      exact_sequence_bounds_recovered: false
+      audit_note: >-
+        The public analysis notebook plots the January 13-15 record and selected
+        channels but contains no explicit onset-box coordinates. Deterministic
+        scenario intervals are therefore used around the published point anchors.
+    head_scarp_onset:
+      point: "2021-01-13T20:00:00"
+      fallback_uncertainty_minutes: 60
+      provenance: das_section_6_channel_989
+      independence: circular_with_das_input
+    rupture_zone_triggering:
+      point: "2021-01-14T03:00:00"
+      fallback_uncertainty_minutes: 60
+      provenance: das_section_4_slip_surface_pattern
+      independence: circular_with_das_input
+    peak_rupture_zone_strain_rate:
+      point: "2021-01-14T12:00:00"
+      fallback_uncertainty_minutes: 60
+      provenance: published_das_minimum_and_shapearray_context
+      independence: partially_independent
+  shapearray:
+    primary_mad_multiplier: 3
+    sensitivity_mad_multipliers:
+      - 2
+      - 3
+      - 4
+    consecutive_samples: 2
+  physical_tensor:
+    context_seconds: 300
+    stride_seconds: 300
+    temporal_bin_seconds: 5
+    spatial_bin_metres: 4
+    temporal_bins: 60
+    spatial_bins: 38
+    minimum_valid_fraction: 0.8
+    units: "s^-1"
+    orientation: upslope_to_downslope
+    orientation_rule: decreasing_channel_elevation
+    autoencoder_fit_end: "2021-01-13T06:00:00"
+    autoencoder_threshold_start: "2021-01-13T06:00:00"
+    autoencoder_threshold_quantile: 0.99
+    autoencoder_persistence_steps: 1
+    autoencoder_epochs: 3
+    autoencoder_batch_size: 64
+    autoencoder_learning_rate: 0.001
+    normalization_clip: 8.0
+    illustrative_section: 4
+    illustrative_window_end: "2021-01-14T12:03:09"
+  neural_ablation_seeds:
+    - 7
+    - 17
+    - 23
+    - 42
+    - 61
+    - 73
+    - 101
+    - 123
+    - 211
+    - 307
+  normalization_sensitivity_seeds:
+    - 42
+    - 61
+    - 101
+
+brienz:
+  classification_window_seconds: 25.6
+  released_output_stride_seconds: 20.48
+  labels_csv: data/raw/albula_rhonegletscher/data/output/labels/labels.csv
+  labelled_features_npz: data/raw/albula_rhonegletscher/data/output/labels/labelled_features_15views.npz
+  class_path: data/raw/albula_rhonegletscher/data/output/classification_results/result_class.npy
+  probability_path: data/raw/albula_rhonegletscher/data/output/classification_results/result_prob.npy
+  radar_csv: data/raw/albula_rhonegletscher/data/input/radar/rocyx_brinzauls_611_247_20230516_20230629.csv
+  rms_dir: data/raw/albula_rhonegletscher/data/output/noise_rms_level
+  train_start: "2023-06-01T00:00:00"
+  train_end_exclusive: "2023-06-15T00:00:00"
+  test_start: "2023-06-15T00:00:00"
+  test_end_exclusive: "2023-07-01T00:00:00"
+  slope_failure_class: 2
+  class_names:
+    0: vehicle_noise
+    1: random_noise
+    2: slope_failure
+    3: narrow_band_noise
+  probability_threshold: 0.75
+  event_match_tolerance_seconds: 60
+  detection_merge_gap_seconds: 60
+  event_sensitivity:
+    probability_thresholds:
+      - 0.50
+      - 0.75
+      - 0.90
+    detection_merge_gap_seconds:
+      - 30
+      - 60
+      - 120
+    event_match_tolerance_seconds:
+      - 30
+      - 60
+      - 120
+    matching_modes:
+      - one_to_one
+      - many_to_one
+    june15_policies:
+      - strict_no_adjustment
+      - day_level_15_june_sensitivity
+  size_strata_edges:
+    - 0.0
+    - 2.5
+    - 3.0
+    - 10.0
+  size_strata_names:
+    - small
+    - medium
+    - large
+  noise_strata_quantiles:
+    - 0.3333333333
+    - 0.6666666667
+  noise_strata_names:
+    - low
+    - medium
+    - high
+  split_audit:
+    views_per_label: 15
+    compact_frequency_rows: 14
+    compact_channel_blocks: 16
+    test_fraction: 0.25
+    random_seed: 20260712
+    trees: 160
+    sibling_dose_response:
+      - 1
+      - 5
+      - 14
+    paired_seeds:
+      - 7
+      - 17
+      - 23
+      - 42
+      - 61
+      - 73
+      - 101
+      - 123
+      - 211
+      - 307
+    robustness_partition_seeds:
+      - 20260701
+      - 20260702
+      - 20260703
+      - 20260704
+      - 20260705
+      - 20260706
+      - 20260707
+      - 20260708
+      - 20260709
+      - 20260710
+    robustness_removal_draws: 3
+    robustness_model_seed: 20260718
+  temporal_null:
+    draws: 5000
+    seed: 20260718
+    shift_unit: common_within_day_circular_episode_sequence
+    preserve_episode_count: true
+    preserve_episode_duration: true
+    preserve_within_day_relative_spacing: true
+    report_without_june15: true
+  bootstrap_draws: 2000
+  bootstrap_seed: 20260712

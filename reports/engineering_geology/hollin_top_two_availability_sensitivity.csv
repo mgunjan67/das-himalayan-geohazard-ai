@@ -1,0 +1,5 @@
+variant,usable_timestamps,threshold_rows,watch_threshold,high_threshold,post_rain_watch_burden_hours,post_rain_high_burden_hours,rupture_point_6h_watch_occupancy,rupture_point_6h_high_occupancy,status,distinct_valid_section_counts,min_valid_sections,max_valid_sections
+reported_top_two_available_sections,8718,480,4.71496934712807,4.933584413742382,16.058333333333334,15.65,0.0,0.0,computed,,,
+fixed_complete_section_subset,8718,480,4.71496934712807,4.933584413742382,16.058333333333334,15.65,0.0,0.0,computed,,,
+require_at_least_five_sections,8718,480,4.71496934712807,4.933584413742382,16.058333333333334,15.65,0.0,0.0,computed,,,
+conditional_null_by_valid_section_count,8718,480,,,,,,,identical_to_reported_when_valid_section_count_is_constant,1.0,6.0,6.0

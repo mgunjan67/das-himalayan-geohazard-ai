@@ -1,0 +1,42 @@
+{
+  "created_at": "2026-07-13T17:01:24.500088+00:00",
+  "config": "configs\\engineering_geology_revision.yaml",
+  "device": "NVIDIA GeForce RTX 3070 Laptop GPU",
+  "seeds": [
+    7,
+    17,
+    23,
+    42,
+    61,
+    73,
+    101,
+    123,
+    211,
+    307
+  ],
+  "seed_count_per_configuration": 10,
+  "representations": [
+    "nearest_square_96x96",
+    "physical_60x38"
+  ],
+  "normalizations": [
+    "pooled",
+    "section_specific"
+  ],
+  "training_and_threshold_data_are_pre_rain": true,
+  "future_value_interpolation": false,
+  "claim_boundary": "Seed variation is optimization variability for a DAS-only preprocessing ablation within one event; it is not event-level statistical uncertainty.",
+  "outputs": {
+    "dataset": "D:\\das_research\\das-himalayan-geohazard-ai\\data\\processed\\engineering_geology\\hollin_physical_grid_and_square_cache.npz",
+    "metadata": "D:\\das_research\\das-himalayan-geohazard-ai\\data\\processed\\engineering_geology\\hollin_physical_grid_metadata.csv",
+    "geometry": "D:\\das_research\\das-himalayan-geohazard-ai\\data\\processed\\engineering_geology\\hollin_cable_geometry.csv",
+    "summary": "D:\\das_research\\das-himalayan-geohazard-ai\\data\\processed\\engineering_geology\\hollin_physical_grid_summary.json",
+    "figure_1": "D:\\das_research\\das-himalayan-geohazard-ai\\reports\\engineering_geology\\figure_1_hollin_site_and_waterfalls.png",
+    "figure_s2": "D:\\das_research\\das-himalayan-geohazard-ai\\reports\\engineering_geology\\figure_s2_physical_representation_comparison.png",
+    "metrics": "D:\\das_research\\das-himalayan-geohazard-ai\\reports\\engineering_geology\\supplementary_physical_ablation_seed_metrics.csv",
+    "summary_table": "D:\\das_research\\das-himalayan-geohazard-ai\\reports\\engineering_geology\\supplementary_physical_ablation_summary.csv",
+    "paired_differences": "D:\\das_research\\das-himalayan-geohazard-ai\\reports\\engineering_geology\\supplementary_physical_ablation_paired_differences.csv",
+    "normalization": "D:\\das_research\\das-himalayan-geohazard-ai\\reports\\engineering_geology\\supplementary_physical_normalization_parameters.csv",
+    "figure": "D:\\das_research\\das-himalayan-geohazard-ai\\reports\\engineering_geology\\figure_s1_physical_ablation_seeds.png"
+  }
+}

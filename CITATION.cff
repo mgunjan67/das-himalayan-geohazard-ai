@@ -1,17 +1,24 @@
 cff-version: 1.2.0
 message: "If you use this benchmark code or derived results, please cite the project and the underlying public datasets."
-title: "DAS Himalayan Geohazard AI: Hollin Hill Landslide DAS Early-Warning Benchmark"
-version: "0.1.0"
-date-released: "2026-07-04"
+title: "Finite-Record DAS Slope-Monitoring Evaluation Audit at Hollin Hill and Brienz"
+version: "0.2.0"
+date-released: "2026-07-14"
 license: MIT
 authors:
-  - name: "DAS Himalayan Geohazard AI Contributors"
-abstract: "Research code for reproducible Distributed Acoustic Sensing landslide early-warning benchmarking, using public Hollin Hill data and Brienz representation-transfer experiments."
+  - family-names: "Mishra"
+    given-names: "Gunjan Kumar"
+    affiliation: "Department of Electronics and Computer Engineering, Institute of Engineering, Pashchimanchal Campus, Tribhuvan University"
+    email: "mgunjan67@gmail.com"
+  - family-names: "Ghimire"
+    given-names: "Bijaya"
+    affiliation: "Department of Electronics and Computer Engineering, Institute of Engineering, Pashchimanchal Campus, Tribhuvan University"
+    email: "vijay.gh74@gmail.com"
+abstract: "Research code and structured outputs for a reproducible finite-record evaluation audit of public Hollin Hill and Brienz distributed acoustic sensing slope-monitoring data."
 keywords:
   - distributed acoustic sensing
   - landslide
-  - early warning
-  - representation learning
+  - evaluation leakage
+  - event-based evaluation
   - geohazard
 references:
   - type: article

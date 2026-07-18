@@ -1,0 +1,20 @@
+{
+  "comparison": "reports\\engineering_geology\\hollin_normalization_transfer_sensitivity.csv",
+  "paired_differences": "reports\\engineering_geology\\hollin_normalization_transfer_paired_differences.csv",
+  "paired_seeds": [
+    42,
+    61,
+    101
+  ],
+  "normalization_fit_sections": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "held_out_section": 6,
+  "validation_section": 5,
+  "same_architecture_hyperparameters_and_seed": true,
+  "same_device_within_each_paired_seed": true,
+  "claim_boundary": "This is a normalization sensitivity within one event and does not create future-event or cross-site evidence."
+}

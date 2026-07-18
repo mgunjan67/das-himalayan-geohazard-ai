@@ -1,0 +1,380 @@
+{
+  "frozen_at": "2026-07-12T08:03:52.028072+00:00",
+  "source": "Crossref works API plus seven manually verified software/data entries",
+  "doi_entries": [
+    {
+      "key": "ouellet2024",
+      "doi": "10.1038/s41467-024-50604-6",
+      "crossref_title": "Previously hidden landslide processes revealed using distributed acoustic sensing with nanostrain-rate sensitivity",
+      "year": 2024
+    },
+    {
+      "key": "kang2024",
+      "doi": "10.1029/2024GL110672",
+      "crossref_title": "Automatic Monitoring of Rock-Slope Failures Using Distributed Acoustic Sensing and Semi-Supervised Learning",
+      "year": 2024
+    },
+    {
+      "key": "rossi2022",
+      "doi": "10.1016/j.enggeo.2022.106729",
+      "crossref_title": "Assessment of Distributed Acoustic Sensing (DAS) performance for geotechnical applications",
+      "year": 2022
+    },
+    {
+      "key": "jousset2018",
+      "doi": "10.1038/s41467-018-04860-y",
+      "crossref_title": "Dynamic strain determination using fibre-optic cables allows imaging of seismological and structural features",
+      "year": 2018
+    },
+    {
+      "key": "ajofranklin2019",
+      "doi": "10.1038/s41598-018-36675-8",
+      "crossref_title": "Distributed Acoustic Sensing Using Dark Fiber for Near-Surface Characterization and Broadband Seismic Event Detection",
+      "year": 2019
+    },
+    {
+      "key": "lindsey2017",
+      "doi": "10.1002/2017GL075722",
+      "crossref_title": "Fiber-Optic Network Observations of Earthquake Wavefields",
+      "year": 2017
+    },
+    {
+      "key": "dou2017",
+      "doi": "10.1038/s41598-017-11986-4",
+      "crossref_title": "Distributed Acoustic Sensing for Seismic Monitoring of The Near Surface: A Traffic-Noise Interferometry Case Study",
+      "year": 2017
+    },
+    {
+      "key": "lindsey2019science",
+      "doi": "10.1126/science.aay5881",
+      "crossref_title": "Illuminating seafloor faults and ocean dynamics with dark fiber distributed acoustic sensing",
+      "year": 2019
+    },
+    {
+      "key": "williams2019",
+      "doi": "10.1038/s41467-019-13262-7",
+      "crossref_title": "Distributed sensing of microseisms and teleseisms with submarine dark fibers",
+      "year": 2019
+    },
+    {
+      "key": "sladen2019",
+      "doi": "10.1038/s41467-019-13793-z",
+      "crossref_title": "Distributed sensing of earthquakes and ocean-solid Earth interactions on seafloor telecom cables",
+      "year": 2019
+    },
+    {
+      "key": "walter2020",
+      "doi": "10.1038/s41467-020-15824-6",
+      "crossref_title": "Distributed acoustic sensing of microseismic sources and wave propagation in glaciated terrain",
+      "year": 2020
+    },
+    {
+      "key": "daley2013",
+      "doi": "10.1190/tle32060699.1",
+      "crossref_title": "Field testing of fiber-optic distributed acoustic sensing (DAS) for subsurface seismic monitoring",
+      "year": 2013
+    },
+    {
+      "key": "mateeva2014",
+      "doi": "10.1111/1365-2478.12116",
+      "crossref_title": "Distributed acoustic sensing for reservoir monitoring with vertical seismic profiling",
+      "year": 2014
+    },
+    {
+      "key": "dean2017",
+      "doi": "10.1111/1365-2478.12419",
+      "crossref_title": "The effect of gauge length on axially incident P-waves measured using fibre optic distributed vibration sensing",
+      "year": 2016
+    },
+    {
+      "key": "fichtner2022",
+      "doi": "10.1093/gji/ggac237",
+      "crossref_title": "Theory of phase transmission fibre-optic deformation sensing",
+      "year": 2022
+    },
+    {
+      "key": "wang2017",
+      "doi": "10.3390/app7070699",
+      "crossref_title": "An Energy Demodulation Based Fiber Optic Sensing System for Landslide Early-Warning",
+      "year": 2017
+    },
+    {
+      "key": "schenato2017",
+      "doi": "10.3390/app7090896",
+      "crossref_title": "A Review of Distributed Fibre Optic Sensors for Geo-Hydrological Applications",
+      "year": 2017
+    },
+    {
+      "key": "intrieri2012",
+      "doi": "10.1016/j.enggeo.2012.07.017",
+      "crossref_title": "Design and implementation of a landslide early warning system",
+      "year": 2012
+    },
+    {
+      "key": "piciullo2018",
+      "doi": "10.1016/j.earscirev.2018.02.013",
+      "crossref_title": "Territorial early warning systems for rainfall-induced landslides",
+      "year": 2018
+    },
+    {
+      "key": "staehli2015",
+      "doi": "10.5194/nhess-15-905-2015",
+      "crossref_title": "Monitoring and prediction in early warning systems for rapid mass movements",
+      "year": 2015
+    },
+    {
+      "key": "segoni2018",
+      "doi": "10.1007/s10346-018-0966-4",
+      "crossref_title": "A review of the recent literature on rainfall thresholds for landslide occurrence",
+      "year": 2018
+    },
+    {
+      "key": "caine1980",
+      "doi": "10.2307/520449",
+      "crossref_title": "The Rainfall Intensity: Duration Control of Shallow Landslides and Debris Flows",
+      "year": 1980
+    },
+    {
+      "key": "guzzetti2008",
+      "doi": "10.1007/s10346-007-0112-1",
+      "crossref_title": "The rainfall intensity-duration control of shallow landslides and debris flows: an update",
+      "year": 2007
+    },
+    {
+      "key": "baum2010",
+      "doi": "10.1007/s10346-009-0177-0",
+      "crossref_title": "Early warning of rainfall-induced shallow landslides and debris flows in the USA",
+      "year": 2009
+    },
+    {
+      "key": "aleotti2004",
+      "doi": "10.1016/j.enggeo.2004.01.007",
+      "crossref_title": "A warning system for rainfall-induced shallow failures",
+      "year": 2004
+    },
+    {
+      "key": "crosta2003",
+      "doi": "10.5194/nhess-3-81-2003",
+      "crossref_title": "Distributed modelling of shallow landslides triggered by intense rainfall",
+      "year": 2003
+    },
+    {
+      "key": "carla2017",
+      "doi": "10.1007/s10346-016-0731-5",
+      "crossref_title": "Guidelines on the use of inverse velocity method as a tool for setting alarm thresholds and forecasting landslides and structure collapses",
+      "year": 2016
+    },
+    {
+      "key": "rose2007",
+      "doi": "10.1016/j.ijrmms.2006.07.014",
+      "crossref_title": "Forecasting potential rock slope failure in open pit mines using the inverse-velocity method",
+      "year": 2007
+    },
+    {
+      "key": "intrieri2019",
+      "doi": "10.1016/j.earscirev.2019.03.019",
+      "crossref_title": "Forecasting the time of failure of landslides at slope-scale: A literature review",
+      "year": 2019
+    },
+    {
+      "key": "dick2015",
+      "doi": "10.1139/cgj-2014-0028",
+      "crossref_title": "Development of an early-warning time-of-failure analysis methodology for open-pit mine slopes utilizing ground-based slope stability radar monitoring data",
+      "year": 2015
+    },
+    {
+      "key": "carla2019",
+      "doi": "10.1038/s41598-019-50792-y",
+      "crossref_title": "Perspectives on the prediction of catastrophic slope failures from satellite InSAR",
+      "year": 2019
+    },
+    {
+      "key": "calvello2016",
+      "doi": "10.5194/nhess-16-103-2016",
+      "crossref_title": "Assessing the performance of regional landslide early warning models: the EDuMaP method",
+      "year": 2016
+    },
+    {
+      "key": "piciullo2017",
+      "doi": "10.1007/s10346-016-0750-2",
+      "crossref_title": "Definition and performance of a threshold-based regional early warning model for rainfall-induced landslides",
+      "year": 2016
+    },
+    {
+      "key": "piciullo2020",
+      "doi": "10.1007/s10346-020-01486-4",
+      "crossref_title": "Standards for the performance assessment of territorial landslide early warning systems",
+      "year": 2020
+    },
+    {
+      "key": "hurlbert1984",
+      "doi": "10.2307/1942661",
+      "crossref_title": "Pseudoreplication and the Design of Ecological Field Experiments",
+      "year": 1984
+    },
+    {
+      "key": "roberts2017",
+      "doi": "10.1111/ecog.02881",
+      "crossref_title": "Cross-validation strategies for data with temporal, spatial, hierarchical, or phylogenetic structure",
+      "year": 2017
+    },
+    {
+      "key": "bergmeir2018",
+      "doi": "10.1016/j.csda.2017.11.003",
+      "crossref_title": "A note on the validity of cross-validation for evaluating autoregressive time series prediction",
+      "year": 2018
+    },
+    {
+      "key": "varma2006",
+      "doi": "10.1186/1471-2105-7-91",
+      "crossref_title": "Bias in error estimation when using cross-validation for model selection",
+      "year": 2006
+    },
+    {
+      "key": "kaufman2012",
+      "doi": "10.1145/2382577.2382579",
+      "crossref_title": "Leakage in data mining",
+      "year": 2012
+    },
+    {
+      "key": "kapoor2023",
+      "doi": "10.1016/j.patter.2023.100804",
+      "crossref_title": "Leakage and the reproducibility crisis in machine-learning-based science",
+      "year": 2023
+    },
+    {
+      "key": "vabalas2019",
+      "doi": "10.1371/journal.pone.0224365",
+      "crossref_title": "Machine learning algorithm validation with a limited sample size",
+      "year": 2019
+    },
+    {
+      "key": "cerqueira2020",
+      "doi": "10.1007/s10994-020-05910-7",
+      "crossref_title": "Evaluating time series forecasting models: an empirical study on performance estimation methods",
+      "year": 2020
+    },
+    {
+      "key": "tashman2000",
+      "doi": "10.1016/S0169-2070(00)00065-0",
+      "crossref_title": "Out-of-sample tests of forecasting accuracy: an analysis and review",
+      "year": 2000
+    },
+    {
+      "key": "lazic2010",
+      "doi": "10.1186/1471-2202-11-5",
+      "crossref_title": "The problem of pseudoreplication in neuroscientific studies: is it affecting your analysis?",
+      "year": 2010
+    },
+    {
+      "key": "saito2015",
+      "doi": "10.1371/journal.pone.0118432",
+      "crossref_title": "The Precision-Recall Plot Is More Informative than the ROC Plot When Evaluating Binary Classifiers on Imbalanced Datasets",
+      "year": 2015
+    },
+    {
+      "key": "molchan1990",
+      "doi": "10.1016/0031-9201(90)90097-H",
+      "crossref_title": "Strategies in strong earthquake prediction",
+      "year": 1990
+    },
+    {
+      "key": "fawcett2006",
+      "doi": "10.1016/j.patrec.2005.10.010",
+      "crossref_title": "An introduction to ROC analysis",
+      "year": 2006
+    },
+    {
+      "key": "davis2006",
+      "doi": "10.1145/1143844.1143874",
+      "crossref_title": "The relationship between Precision-Recall and ROC curves",
+      "year": 2006
+    },
+    {
+      "key": "gneiting2007",
+      "doi": "10.1198/016214506000001437",
+      "crossref_title": "Strictly Proper Scoring Rules, Prediction, and Estimation",
+      "year": 2007
+    },
+    {
+      "key": "hand2001",
+      "doi": "10.1023/A:1010920819831",
+      "crossref_title": "A Simple Generalisation of the Area Under the ROC Curve for Multiple Class Classification Problems",
+      "year": 2001
+    },
+    {
+      "key": "turnbull1976",
+      "doi": "10.1111/j.2517-6161.1976.tb01597.x",
+      "crossref_title": "The Empirical Distribution Function with Arbitrarily Grouped, Censored and Truncated Data",
+      "year": 1976
+    },
+    {
+      "key": "finkelstein1986",
+      "doi": "10.2307/2530698",
+      "crossref_title": "A Proportional Hazards Model for Interval-Censored Failure Time Data",
+      "year": 1986
+    },
+    {
+      "key": "field2007",
+      "doi": "10.1111/j.1467-9868.2007.00593.x",
+      "crossref_title": "Bootstrapping Clustered Data",
+      "year": 2007
+    },
+    {
+      "key": "cameron2008",
+      "doi": "10.1162/rest.90.3.414",
+      "crossref_title": "Bootstrap-Based Improvements for Inference with Clustered Errors",
+      "year": 2008
+    },
+    {
+      "key": "hernan2016",
+      "doi": "10.1093/aje/kwv254",
+      "crossref_title": "Using Big Data to Emulate a Target Trial When a Randomized Trial Is Not Available: Table 1.",
+      "year": 2016
+    },
+    {
+      "key": "bao2012",
+      "doi": "10.3390/s120708601",
+      "crossref_title": "Recent Progress in Distributed Fiber Optic Sensors",
+      "year": 2012
+    },
+    {
+      "key": "masoudi2016",
+      "doi": "10.1063/1.4939482",
+      "crossref_title": "Contributed Review: Distributed optical fibre dynamic strain sensing",
+      "year": 2016
+    },
+    {
+      "key": "lindsey2021",
+      "doi": "10.1146/annurev-earth-072420-065213",
+      "crossref_title": "Fiber-Optic Seismology",
+      "year": 2021
+    },
+    {
+      "key": "zhan2020",
+      "doi": "10.1785/0220190112",
+      "crossref_title": "Distributed Acoustic Sensing Turns Fiber-Optic Cables into Sensitive Seismic Antennas",
+      "year": 2019
+    },
+    {
+      "key": "harris2020",
+      "doi": "10.1038/s41586-020-2649-2",
+      "crossref_title": "Array programming with NumPy",
+      "year": 2020
+    },
+    {
+      "key": "virtanen2020",
+      "doi": "10.1038/s41592-019-0686-2",
+      "crossref_title": "SciPy 1.0: fundamental algorithms for scientific computing in Python",
+      "year": 2020
+    },
+    {
+      "key": "geyer1992",
+      "doi": "10.1214/ss/1177011137",
+      "crossref_title": "Practical Markov Chain Monte Carlo",
+      "year": 1992
+    }
+  ],
+  "custom_entry_count": 7,
+  "total_entries": 69
+}
